@@ -1,0 +1,2185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REMIDIAL / PERBAIKAN PSAS BAHASA INDONESIA KELAS 6</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #FF6B6B;
+    --secondary: #4ECDC4;
+    --accent: #FFE66D;
+    --purple: #845EC2;
+    --blue: #0089BA;
+    --green: #00C9A7;
+    --dark: #2B2D42;
+    --light: #F7F9FC;
+    --card-bg: #FFFFFF;
+    --font-size-base: 18px;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #FF9A9E 0%, #FECFEF 25%, #A1C4FD 60%, #C2E9FB 100%);
+    background-attachment: fixed;
+    color: var(--dark);
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  /* Decorative Floating Shapes */
+  .bg-shapes {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+  }
+  .shape {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.35;
+    animation: floatAnim 12s infinite ease-in-out;
+  }
+  .shape-1 { width: 180px; height: 180px; background: #FFE66D; top: 5%; left: 5%; animation-delay: 0s; }
+  .shape-2 { width: 250px; height: 250px; background: #4ECDC4; bottom: 10%; right: 5%; animation-delay: 3s; }
+  .shape-3 { width: 120px; height: 120px; background: #FF6B6B; top: 45%; right: 15%; animation-delay: 6s; }
+  .shape-4 { width: 150px; height: 150px; background: #845EC2; bottom: 15%; left: 12%; animation-delay: 2s; }
+
+  @keyframes floatAnim {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-25px) rotate(12deg); }
+  }
+
+  h1, h2, h3, .brand-title {
+    font-family: 'Fredoka', cursive, sans-serif;
+  }
+
+  .container {
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  /* Top Floating Controls */
+  .top-bar {
+    position: fixed;
+    top: 12px;
+    right: 15px;
+    z-index: 100;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .btn-icon {
+    background: #fff;
+    border: 3px solid var(--dark);
+    border-radius: 50px;
+    padding: 8px 14px;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 4px 0 var(--dark);
+    transition: all 0.15s;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .btn-icon:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 var(--dark);
+  }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border: 4px solid var(--dark);
+    border-radius: 28px;
+    box-shadow: 0 10px 0 var(--dark);
+    padding: 32px;
+    position: relative;
+  }
+
+  .hidden {
+    display: none !important;
+  }
+
+  /* Login Screen */
+  .login-wrapper {
+    max-width: 560px;
+    margin: 0 auto;
+    width: 100%;
+    text-align: center;
+  }
+
+  .badge-header {
+    display: inline-block;
+    background: var(--accent);
+    border: 3px solid var(--dark);
+    padding: 6px 18px;
+    border-radius: 50px;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    margin-bottom: 12px;
+    box-shadow: 0 3px 0 var(--dark);
+  }
+
+  .login-title {
+    font-size: 28px;
+    color: var(--purple);
+    line-height: 1.25;
+    margin-bottom: 8px;
+    text-shadow: 2px 2px 0px #FFE66D;
+  }
+
+  .device-lock-badge {
+    background: #E8F8F5;
+    border: 2px dashed var(--green);
+    color: #0E6251;
+    padding: 8px 14px;
+    border-radius: 14px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    display: inline-block;
+  }
+
+  .form-group {
+    text-align: left;
+    margin-bottom: 18px;
+  }
+
+  .form-group label {
+    display: block;
+    font-weight: 800;
+    margin-bottom: 6px;
+    font-size: 16px;
+    color: var(--dark);
+  }
+
+  .form-control {
+    width: 100%;
+    padding: 14px 16px;
+    border: 3px solid var(--dark);
+    border-radius: 16px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    background: #F8FAFC;
+    outline: none;
+    transition: 0.2s;
+  }
+  .form-control:focus {
+    border-color: var(--purple);
+    background: #FFF;
+    box-shadow: 0 0 0 4px rgba(132, 94, 194, 0.2);
+  }
+  .form-control:disabled {
+    background: #E2E8F0;
+    color: #475569;
+    cursor: not-allowed;
+  }
+
+  .btn-primary {
+    width: 100%;
+    padding: 16px 24px;
+    background: var(--primary);
+    color: #fff;
+    border: 3px solid var(--dark);
+    border-radius: 18px;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 6px 0 var(--dark);
+    transition: all 0.15s;
+    letter-spacing: 0.5px;
+  }
+  .btn-primary:hover {
+    background: #ff5252;
+  }
+  .btn-primary:active {
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 var(--dark);
+  }
+
+  .btn-success {
+    background: var(--green);
+    color: var(--dark);
+  }
+  .btn-success:hover {
+    background: #00b899;
+  }
+
+  .btn-purple {
+    background: var(--purple);
+    color: #fff;
+  }
+
+  /* Notification Status Card */
+  .status-box {
+    border: 4px solid var(--dark);
+    border-radius: 24px;
+    padding: 28px;
+    text-align: center;
+    margin-top: 10px;
+  }
+  .status-pass {
+    background: linear-gradient(135deg, #D4FC79 0%, #96E6A1 100%);
+  }
+  .status-fail {
+    background: linear-gradient(135deg, #FF6B6B 0%, #EE5253 100%);
+    color: #FFFFFF;
+  }
+  .score-circle {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: #FFF;
+    color: var(--dark);
+    border: 4px solid var(--dark);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+    box-shadow: 0 6px 0 var(--dark);
+  }
+  .score-circle span {
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+  .score-circle strong {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 38px;
+    line-height: 1;
+  }
+
+  /* Exam Fullscreen Layout */
+  #exam-screen {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: #F0F4F8;
+    z-index: 50;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .exam-header {
+    background: linear-gradient(90deg, #845EC2, #0089BA);
+    color: #fff;
+    padding: 10px 20px;
+    border-bottom: 4px solid var(--dark);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .student-pill {
+    background: rgba(255,255,255,0.2);
+    border: 2px solid #fff;
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-weight: 800;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .exam-tools {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .tool-btn {
+    background: #FFE66D;
+    color: var(--dark);
+    border: 2px solid var(--dark);
+    border-radius: 12px;
+    padding: 6px 12px;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 3px 0 var(--dark);
+  }
+  .tool-btn:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--dark);
+  }
+
+  .exam-body {
+    flex: 1;
+    display: flex;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .question-area {
+    flex: 1;
+    overflow-y: auto;
+    padding: 24px 32px;
+    font-size: var(--font-size-base);
+    line-height: 1.65;
+    background: #FFFFFF;
+  }
+
+  .q-meta-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 3px dashed #E2E8F0;
+  }
+
+  .q-number-badge {
+    background: var(--secondary);
+    color: var(--dark);
+    border: 3px solid var(--dark);
+    padding: 6px 18px;
+    border-radius: 14px;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    box-shadow: 0 3px 0 var(--dark);
+  }
+
+  .q-type-tag {
+    background: #EDF2F7;
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 800;
+    color: #4A5568;
+  }
+
+  .stimulus-box {
+    background: #FFFDF5;
+    border: 3px solid #F6AD55;
+    border-radius: 18px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 0 rgba(246, 173, 85, 0.3);
+  }
+  .stimulus-box p {
+    margin-bottom: 10px;
+    text-align: justify;
+    text-indent: 24px;
+  }
+  .stimulus-box p:last-child {
+    margin-bottom: 0;
+  }
+  .stimulus-title {
+    font-weight: 800;
+    text-align: center !important;
+    text-indent: 0 !important;
+    font-size: 1.1em;
+    color: #C05621;
+    margin-bottom: 12px !important;
+  }
+
+  /* Maximum Clear Image Container without showing filename */
+  .stimulus-image-wrapper {
+    width: 100%;
+    text-align: center;
+    margin: 16px 0;
+    background: #F8FAFC;
+    border: 3px solid var(--dark);
+    border-radius: 18px;
+    padding: 12px;
+  }
+  .stimulus-image-wrapper img {
+    max-width: 100%;
+    max-height: 460px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .question-text {
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: var(--dark);
+  }
+
+  /* Options Styling */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .option-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 14px 18px;
+    background: #F8FAFC;
+    border: 3px solid #CBD5E1;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .option-item:hover {
+    border-color: var(--blue);
+    background: #EBF8FF;
+  }
+  .option-item.selected {
+    background: #E6FFFA;
+    border-color: var(--dark);
+    box-shadow: 0 4px 0 var(--dark);
+  }
+  .option-letter {
+    min-width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: #FFF;
+    border: 2px solid var(--dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .option-item.selected .option-letter {
+    background: var(--accent);
+  }
+
+  /* Table PGK Kategori */
+  .pgk-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    border: 3px solid var(--dark);
+  }
+  .pgk-table th, .pgk-table td {
+    border: 2px solid var(--dark);
+    padding: 12px;
+  }
+  .pgk-table th {
+    background: var(--accent);
+    font-family: 'Fredoka', sans-serif;
+  }
+  .pgk-radio {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    accent-color: var(--purple);
+  }
+
+  /* Matching / Essay Inputs */
+  .essay-textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 14px;
+    border: 3px solid var(--dark);
+    border-radius: 16px;
+    font-family: 'Nunito', sans-serif;
+    font-size: inherit;
+    font-weight: 600;
+  }
+  .match-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background: #F8FAFC;
+    border: 2px solid var(--dark);
+    border-radius: 14px;
+    margin-bottom: 10px;
+  }
+  .match-select {
+    padding: 10px 14px;
+    border: 2px solid var(--dark);
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.95em;
+    background: #FFF;
+  }
+
+  /* Collapsible Compact Navigator Sidebar */
+  .nav-sidebar {
+    width: 250px;
+    background: #F8FAFC;
+    border-left: 4px solid var(--dark);
+    padding: 16px;
+    overflow-y: auto;
+    transition: all 0.25s ease;
+    flex-shrink: 0;
+  }
+  .nav-sidebar.collapsed {
+    width: 0;
+    padding: 0;
+    border-left: none;
+    overflow: hidden;
+  }
+  .nav-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 6px;
+    margin-top: 12px;
+  }
+  .nav-btn {
+    aspect-ratio: 1;
+    border: 2px solid var(--dark);
+    border-radius: 8px;
+    background: #FFF;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .nav-btn.answered {
+    background: var(--green);
+    color: var(--dark);
+  }
+  .nav-btn.active {
+    background: var(--accent);
+    transform: scale(1.08);
+    box-shadow: 0 2px 0 var(--dark);
+  }
+
+  .exam-footer {
+    background: #FFF;
+    border-top: 4px solid var(--dark);
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  /* Result & Certificate */
+  .cert-container {
+    background: #FFFDF7;
+    border: 10px double #D69E2E;
+    border-radius: 20px;
+    padding: 36px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    margin: 20px 0;
+  }
+  .cert-ribbon {
+    font-size: 48px;
+    margin-bottom: 8px;
+  }
+  .cert-title {
+    font-size: 32px;
+    color: #B7791F;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+  }
+  .cert-name {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 30px;
+    color: var(--purple);
+    border-bottom: 3px solid var(--dark);
+    display: inline-block;
+    padding: 4px 24px;
+    margin: 12px 0;
+  }
+
+  .feedback-list {
+    text-align: left;
+    max-height: 420px;
+    overflow-y: auto;
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .fb-item {
+    padding: 14px 18px;
+    border-radius: 16px;
+    border: 3px solid var(--dark);
+  }
+  .fb-correct {
+    background: #E6FFFA;
+    border-color: #38B2AC;
+  }
+  .fb-wrong {
+    background: #FFF5F5;
+    border-color: #FC8181;
+  }
+
+  /* Hidden Admin Panel Modal */
+  .modal-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.7);
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .modal-box {
+    background: #FFF;
+    border: 4px solid var(--dark);
+    border-radius: 24px;
+    max-width: 900px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 28px;
+  }
+
+  .log-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin-top: 12px;
+  }
+  .log-table th, .log-table td {
+    border: 1px solid #CBD5E1;
+    padding: 8px;
+    text-align: left;
+  }
+  .log-table th {
+    background: #EDF2F7;
+  }
+
+  @media print {
+    body * { visibility: hidden; }
+    #certificate-area, #certificate-area * { visibility: visible; }
+    #certificate-area {
+      position: fixed;
+      left: 0; top: 0; width: 100%;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="bg-shapes">
+  <div class="shape shape-1"></div>
+  <div class="shape shape-2"></div>
+  <div class="shape shape-3"></div>
+  <div class="shape shape-4"></div>
+</div>
+
+<!-- Top Controls (Audio & Secret Teacher Trigger) -->
+<div class="top-bar" id="home-top-bar">
+  <button class="btn-icon" onclick="toggleBGM()" id="bgm-btn" title="Musik Latar Ceria">🎵 Musik: OFF</button>
+  <span id="secret-admin-trigger" style="opacity:0.15; cursor:pointer; font-size:18px; padding:6px;" title="Panel Guru">⚙️</span>
+</div>
+
+<div class="container" id="main-container">
+  <!-- SCREEN 1: LOGIN -->
+  <div id="login-screen" class="login-wrapper">
+    <div class="card">
+      <div class="badge-header">✨ CBT INTERAKTIF & CERIA ✨</div>
+      <h1 class="login-title">REMIDIAL / PERBAIKAN PSAS<br>BAHASA INDONESIA KELAS 6</h1>
+      <p style="font-size:14px; color:#64748B; font-weight:700; margin-bottom:14px;">Korwil Kapanewon Ngaglik • Kabupaten Sleman</p>
+      
+      <div class="device-lock-badge" id="device-info-badge">
+        🔒 ID Perangkat: <span id="display-device-id">Mendeteksi...</span> (1 Perangkat = 1 Siswa)
+      </div>
+
+      <div id="locked-notice" class="hidden" style="background:#FFF3CD; border:2px solid #FFC107; color:#856404; padding:10px 14px; border-radius:12px; font-size:13px; font-weight:700; margin-bottom:16px;">
+        Perangkat ini telah terkunci untuk siswa di bawah ini dan tidak dapat digunakan untuk nama lain.
+      </div>
+
+      <div class="form-group">
+        <label for="student-select">👦👧 Pilih Nama Siswa:</label>
+        <select id="student-select" class="form-control">
+          <option value="">-- Pilih Nama Lengkap Kamu --</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="absen-input">🔢 Nomor Absen:</label>
+        <input type="number" id="absen-input" class="form-control" placeholder="Masukkan nomor absen (bebas, contoh: 12)" min="1" max="50">
+      </div>
+
+      <button class="btn-primary" onclick="handleLogin()">🚀 MASUK & CEK HASIL PSAS</button>
+    </div>
+  </div>
+
+  <!-- SCREEN 2: STATUS NOTIFICATION -->
+  <div id="status-screen" class="login-wrapper hidden">
+    <div class="card">
+      <div id="status-content"></div>
+    </div>
+  </div>
+
+  <!-- SCREEN 4: RESULT & CERTIFICATE / RETRY -->
+  <div id="result-screen" class="hidden" style="max-width:850px; margin:0 auto; width:100%;">
+    <div class="card" id="result-card">
+      <!-- Dynamic Result Content -->
+    </div>
+  </div>
+</div>
+
+<!-- SCREEN 3: FULLSCREEN EXAM INTERFACE -->
+<div id="exam-screen" class="hidden">
+  <div class="exam-header">
+    <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+      <span style="font-family:'Fredoka',sans-serif; font-size:18px; font-weight:700;">📚 REMIDIAL B. INDONESIA</span>
+      <div class="student-pill">
+        <span id="exam-student-name">Siswa</span> • Absen: <span id="exam-student-absen">-</span> • Percobaan ke-<span id="exam-attempt-num">1</span>
+      </div>
+    </div>
+
+    <div class="exam-tools">
+      <button class="tool-btn" onclick="changeFontSize(-2)" title="Perkecil Huruf">A-</button>
+      <button class="tool-btn" onclick="changeFontSize(2)" title="Perbesar Huruf">A+</button>
+      <button class="tool-btn" onclick="toggleBGM()" id="exam-bgm-btn">🎵</button>
+      <button class="tool-btn" onclick="toggleFullscreen()" title="Layar Penuh">⛶ Fullscreen</button>
+      <button class="tool-btn" style="background:#4ECDC4;" onclick="toggleNavSidebar()" id="toggle-nav-btn">☰ Nomor Soal</button>
+    </div>
+  </div>
+
+  <div class="exam-body">
+    <div class="question-area" id="question-container">
+      <!-- Question rendered dynamically -->
+    </div>
+
+    <div class="nav-sidebar" id="nav-sidebar">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <strong style="font-family:'Fredoka',sans-serif; font-size:15px;">Navigasi Soal (40)</strong>
+        <button onclick="toggleNavSidebar()" style="border:none; background:none; font-weight:800; cursor:pointer; font-size:16px;">✕</button>
+      </div>
+      <div style="font-size:11px; color:#64748B; margin-top:4px;">
+        <span style="display:inline-block;width:10px;height:10px;background:var(--green);border:1px solid #000;"></span> Dijawab &nbsp;
+        <span style="display:inline-block;width:10px;height:10px;background:#FFF;border:1px solid #000;"></span> Belum
+      </div>
+      <div class="nav-grid" id="nav-grid"></div>
+      <button class="btn-primary btn-success" style="margin-top:20px; font-size:15px; padding:12px;" onclick="confirmFinishExam()">✅ SELESAI & KUMPULKAN</button>
+    </div>
+  </div>
+
+  <div class="exam-footer">
+    <button class="btn-icon" id="btn-prev" onclick="prevQuestion()">⬅️ Sebelumnya</button>
+    <span style="font-weight:800; font-size:14px;" id="progress-text">Terjawab: 0 / 40</span>
+    <button class="btn-icon" style="background:var(--accent);" id="btn-next" onclick="nextQuestion()">Selanjutnya ➡️</button>
+  </div>
+</div>
+
+<!-- HIDDEN ADMIN / TEACHER MODAL -->
+<div id="admin-modal" class="modal-overlay hidden">
+  <div class="modal-box">
+    <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:3px solid var(--dark); padding-bottom:12px; margin-bottom:16px;">
+      <h2 style="color:var(--purple);">🔐 Panel Monitoring Guru & Sinkronisasi Spreadsheet</h2>
+      <button class="btn-icon" onclick="closeAdminModal()">✕ Tutup</button>
+    </div>
+
+    <div id="admin-login-box">
+      <p style="margin-bottom:10px; font-weight:700;">Masukkan PIN Guru untuk membuka log aktivitas & pengaturan Spreadsheet (PIN Default: <code>123456</code>):</p>
+      <div style="display:flex; gap:10px; max-width:360px;">
+        <input type="password" id="admin-pin-input" class="form-control" placeholder="PIN Guru">
+        <button class="btn-primary" style="width:auto;" onclick="verifyAdminPin()">Buka</button>
+      </div>
+    </div>
+
+    <div id="admin-dashboard" class="hidden">
+      <div style="background:#EBF8FF; border:2px solid #3182CE; border-radius:14px; padding:14px; margin-bottom:16px;">
+        <h3 style="font-size:16px; color:#2B6CB0; margin-bottom:6px;">📊 Konfigurasi Google Spreadsheet Webhook (Monitoring Orang Tua)</h3>
+        <p style="font-size:13px; margin-bottom:8px;">Tempel URL Web App Google Apps Script di bawah ini agar setiap aktivitas siswa (Login, Percobaan ke-N, Skor, Jawaban Benar/Salah, Status Lulus) terkirim otomatis secara real-time:</p>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <input type="text" id="sheets-url-input" class="form-control" style="padding:8px 12px; font-size:13px; background:#E6FFFA; color:#234E52;" value="https://script.google.com/macros/s/AKfycbwMan1_CEEl6svdp0TRI5K2Nu5nTzysRnYBbbsobDxJAlNq9N27722aWboHQ3JhuYn9og/exec" readonly>
+          <span class="btn-icon" style="background:var(--green); cursor:default; white-space:nowrap;">🔒 URL Paten Aktif</span>
+        </div>
+        <details style="margin-top:8px; font-size:12px;">
+          <summary style="cursor:pointer; font-weight:800; color:#2C5282;">Lihat Kode Google Apps Script untuk Spreadsheet</summary>
+          <pre style="background:#1A202C; color:#E2E8F0; padding:10px; border-radius:8px; overflow-x:auto; margin-top:6px;">function doPost(e) {
+  var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+  var data = JSON.parse(e.postData.contents);
+  if (sheet.getLastRow() === 0) {
+    sheet.appendRow(["Waktu", "ID Perangkat", "Nama Siswa", "No Absen", "Nilai Awal", "Percobaan Ke", "Aktivitas", "Skor Remidial", "Benar", "Salah", "Status", "Detail Jawaban"]);
+  }
+  sheet.appendRow([data.timestamp, data.deviceId, data.studentName, data.absen, data.initialScore, data.attempt, data.activity, data.remedialScore, data.correctCount, data.wrongCount, data.status, data.detail]);
+  return ContentService.createTextOutput(JSON.stringify({result: "success"})).setMimeType(ContentService.MimeType.JSON);
+}</pre>
+        </details>
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+        <h3>📋 Log Aktivitas Siswa (Real-Time)</h3>
+        <div style="display:flex; gap:8px;">
+          <button class="btn-icon" style="background:var(--accent);" onclick="exportCSV()">📥 Download CSV (Spreadsheet)</button>
+          <button class="btn-icon" style="background:#FEB2B2;" onclick="resetDeviceLock()">🔓 Reset Kunci Perangkat Ini</button>
+        </div>
+      </div>
+
+      <div style="overflow-x:auto;">
+        <table class="log-table" id="admin-log-table">
+          <thead>
+            <tr>
+              <th>Waktu</th>
+              <th>ID Perangkat</th>
+              <th>Nama Siswa</th>
+              <th>Absen</th>
+              <th>Nilai Awal</th>
+              <th>Percobaan</th>
+              <th>Aktivitas</th>
+              <th>Skor</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ================= 1. STUDENT DATA =================
+const STUDENTS_DATA = [
+  { name: "AFRILIA ARISNA GRIVILIA AN", score: 82 },
+  { name: "AISHA JIAN SHASMEEN", score: 86 },
+  { name: "AKMAL THAARIQ", score: 74 },
+  { name: "ALIF HAFIZH RAFANU", score: 96 },
+  { name: "ARJUNA BALA ADE NANTA", score: 58 },
+  { name: "ASSYIFA SEPHIANA NURKHASANAH", score: 56 },
+  { name: "AZZAHRA SHEILA NADA CALISTA", score: 66 },
+  { name: "BIMA ARYA SUGIYARTO", score: 88 },
+  { name: "BIMA RAYYAN PRADIPTA", score: 62 },
+  { name: "DARREL AGIL ARYAPUTRA", score: 40 },
+  { name: "FABRIZIO RENAND HAMSAH", score: 80 },
+  { name: "GAVIN RIZKY RAMADHAN GAUTAMA", score: 44 },
+  { name: "HILAL ABIYYU PRAYOGO", score: 62 },
+  { name: "HUMAM ABDUL KARIM RAMADHAN", score: 76 },
+  { name: "KIRANIA THALITA JASMINE", score: 44 },
+  { name: "LUTHFIANA PURNAMASARI", score: 96 },
+  { name: "MUHAMMAD DZULHI AKBAR TRI ARDIAN", score: 84 },
+  { name: "MUHAMMAD HABIBI AL FITHRA", score: 48 },
+  { name: "NARENDRA ALDI KESIT WICAKSONO", score: 62 },
+  { name: "REDHO PUTRA RAMADHAN", score: 72 },
+  { name: "SANDY ARYA SADEWA", score: 46 },
+  { name: "SULTAN ALFARIZI ADIWENA", score: 90 },
+  { name: "TIARA AYUNINDYA WIDODO", score: 88 },
+  { name: "ZAKI ADITYA PUTRA", score: 86 },
+  { name: "ZALFA ARSIFA OKTARIA", score: 78 }
+];
+
+// ================= 2. QUESTIONS BANK (40 SOAL PERSIS NASKAH + KUNCI + HINT) =================
+const STIMULUS_1_3 = `
+  <div class="stimulus-box">
+    <div style="font-weight:700; font-size:0.9em; color:#718096; margin-bottom:6px;">Perhatikan Teks Eksplanasi berikut! (untuk Soal No 1 – 3)</div>
+    <p class="stimulus-title">Pencemaran Tanah oleh Bahan Kimia</p>
+    <p>Pencemaran tanah terjadi ketika tanah tercampur bahan kimia berbahaya. Bahan kimia ini berasal dari pestisida, pupuk buatan, atau limbah pabrik. Zat tersebut masuk dan mencemari tanah. Zat itu akan merusak kesuburan dalam suatu ekosistem. Akibatnya, tanah menjadi sulit untuk ditanami dan tidak sehat.</p>
+    <p>Pencemaran tanah sering terjadi karena penggunaan bahan kimia yang terlalu banyak. Seringkali, petani memakai pestisida terlalu banyak untuk membasmi hama. Selain itu, limbah pabrik yang dibuang sembarangan dapat meresap ke tanah. Proses ini mengakibatkan tanah yang subur kehilangan unsur penting bagi tanaman. Unsur penting yang dibutuhkan tanaman seperti mineral, air, dan zat hara.</p>
+    <p>Tanah yang tercemar dapat berdampak buruk bagi makhluk hidup. Tanaman tidak tumbuh dengan baik bahkan mati karena zat berbahaya yang ada di dalam tanah. Hewan yang hidup di tanah dapat terganggu, karena bahan kimia yang terkonsumsi hewan tersebut. Jika manusia mengonsumsi hasil tanaman dari tanah tercemar, maka kesehatan manusia juga akan terganggu.</p>
+    <p>Untuk mengatasi masalah ini, perlu dilakukan upaya untuk menjaga lingkungan agar aman dari pencemaran tanah. Pencemaran bahan kimia dapat dikurangi dan diganti dengan menggunakan bahan alami. Limbah pabrik juga dapat diolah terlebih dahulu sebelum dibuang ke tanah. Selain itu, masyarakat perlu menjaga kebersihan lingkungan agar tanah tetap sehat dan tidak tercemar.</p>
+    <div style="font-size:0.85em; font-style:italic; color:#4A5568; margin-top:8px;">Sumber : Susanto, Hadi. Pencemaran Lingkungan dan dampaknya dengan perubahan.</div>
+  </div>
+`;
+
+const QUESTIONS = [
+  {
+    no: 1, type: "pg",
+    stimulus: STIMULUS_1_3,
+    q: "Ide pokok pada paragraf kedua yang tepat adalah ...",
+    options: [
+      { id: "A", text: "Pencemaran tanah yang diakibatkan oleh bahan kimia." },
+      { id: "B", text: "Upaya menjaga lingkungan dari pencemaran tanah." },
+      { id: "C", text: "Dampak buruk bahan kimia bagi makhluk hidup." },
+      { id: "D", text: "Bahan kimia yang dapat mencemari tanah." }
+    ],
+    answer: "C",
+    hint: "Perhatikan kembali teks pada soal nomor 1 dan sesuaikan opsi yang paling tepat berdasarkan pedoman penilaian teks eksplanasi tersebut."
+  },
+  {
+    no: 2, type: "pg",
+    stimulus: STIMULUS_1_3,
+    q: "Berdasarkan teks eksplanasi tersebut, informasi tersurat yang sesuai adalah ...",
+    options: [
+      { id: "A", text: "Pengolahan limbah pabrik dilakukan dengan cara mencampurkan bahan kimia sebelum dibuang ke tanah." },
+      { id: "B", text: "Petani menggunakan bahan kimia agar tanaman menjadi lebih subur, tahan hama, dan lingkungan tetap aman." },
+      { id: "C", text: "Hewan yang hidup di dalam tanah dapat bertahan hidup karena bahan kimia yang tercerna dalam tubuhnya." },
+      { id: "D", text: "Limbah pabrik yang dibuang sembarangan akan meresap tanah dan mengakibatkan tanah kehilangan unsur penting." }
+    ],
+    answer: "D",
+    hint: "Baca kembali kalimat ketiga dan keempat pada paragraf kedua untuk menemukan fakta yang tertulis secara langsung (tersurat)."
+  },
+  {
+    no: 3, type: "pg",
+    stimulus: STIMULUS_1_3,
+    q: "Kesimpulan tersirat yang sesuai dengan teks tersebut adalah ...",
+    options: [
+      { id: "A", text: "Manusia perlu mencuci sayuran atau tanaman sebelum dikonsumsi dan membersihkan lingkungan agar tetap sehat dan aman." },
+      { id: "B", text: "Petani perlu mencegah pencemaran tanah dengan cara menambah penggunaan pupuk kimia dan pestisida pada tanaman." },
+      { id: "C", text: "Pencemaran tanah akan membuat tanah semakin subur dan melestarikan ekosistem sekitar tanaman dengan baik." },
+      { id: "D", text: "Bahan kimia yang masuk ke dalam tanah akan dapat menyuburkan tanah meskipun dalam jumlah yang sedikit." }
+    ],
+    answer: "A",
+    hint: "Pahami pesan tersembunyi dari dampak tanaman tercemar yang dikonsumsi manusia pada paragraf ketiga dan upaya menjaga lingkungan pada paragraf keempat."
+  },
+  {
+    no: 4, type: "pg",
+    stimulus: `<div class="stimulus-box">Perhatikan pernyataan berikut!<br>(i) Memberikan informasi terjadinya peristiwa atau pengalaman pribadi seseorang.<br>(ii) Struktur teks berisi pernyataan umum, deretan penjelas, dan interpretasi.<br>(iii) Terdapat opini dan fakta yang mendukung proses terjadinya peristiwa.<br>(iv) Menggunakan bahasa yang jelas dan disusun secara runtut.</div>`,
+    q: "Pernyataan yang termasuk ciri-ciri teks eksplanasi yang tepat adalah nomor ....",
+    options: [
+      { id: "A", text: "(i) dan (iii)" },
+      { id: "B", text: "(i) dan (iv)" },
+      { id: "C", text: "(ii) dan (iii)" },
+      { id: "D", text: "(ii) dan (iv)" }
+    ],
+    answer: "D",
+    hint: "Ingat kembali struktur baku teks eksplanasi (pernyataan umum, deretan penjelas, interpretasi) serta sifat bahasanya yang ilmiah, faktual (bukan opini/pengalaman pribadi), dan runtut."
+  },
+  {
+    no: 5, type: "pg",
+    stimulus: `<div class="stimulus-box">Perhatikan teks berikut!<p>Hutan berperan dalam menjaga keseimbangan lingkungan. Pohon-pohon di hutan dapat menyerap karbondioksida. Pepohonan menghasilkan oksigen yang berguna bagi makhluk hidup. Hutan juga menjadi habitat ribuan jenis hewan dan tanaman yang membuat keanekaragaman hayati dapat lestari.</p><p>Apabila hutan ditebang secara berlebihan, tanah menjadi gersang. Hal ini dapat menyebabkan tanah longsor dan banjir saat hujan turun. Tanah akan kehilangan kemampuan menyerap air. Oleh karena itu, kita harus menjaga kelestarian hutan dengan melakukan reboisasi agar makhluk hidup dan lingkungan tetap seimbang.</p></div>`,
+    q: "Akibat dari hutan yang ditebang secara berlebihan adalah ...",
+    options: [
+      { id: "A", text: "Tanah tetap subur dan hewan dapat berkembang biak." },
+      { id: "B", text: "Tanah menjadi gersang dan dapat menimbulkan banjir." },
+      { id: "C", text: "Lingkungan dan makhluk hidup menjadi seimbang." },
+      { id: "D", text: "Keanekaragaman hayati tetap lestari dan aman." }
+    ],
+    answer: "B",
+    hint: "Cermati kalimat pertama dan kedua pada paragraf kedua teks tersebut."
+  },
+  {
+    no: 6, type: "pg",
+    stimulus: "",
+    q: "Berikut ini kalimat yang mengandung kata berkonsonan rangkap adalah ...",
+    options: [
+      { id: "A", text: "Sampah rumah tangga perlu diolah agar tidak mencemari lingkungan." },
+      { id: "B", text: "Tanah yang lembah sangat cocok untuk menanam sayur dan buah." },
+      { id: "C", text: "Kelompok tani Desa Sukatanam menyelenggarakan panen raya." },
+      { id: "D", text: "Plastik merupakan sampah yang akan terurai berjuta tahun." }
+    ],
+    answer: "D",
+    hint: "Konsonan rangkap (kluster) adalah dua huruf konsonan yang berdampingan dalam satu suku kata dan diucapkan menyatu, misalnya huruf 'pl' pada kata di awal kalimat."
+  },
+  {
+    no: 7, type: "pg",
+    stimulus: `<div class="stimulus-box">Salah satu upaya mengatasi pencemaran tanah adalah mengurangi penggunaan pestisida.</div>`,
+    q: "Makna kata <strong>pestisida</strong> yang tepat adalah bahan kimia untuk membunuh ....",
+    options: [
+      { id: "A", text: "gulma" },
+      { id: "B", text: "hama" },
+      { id: "C", text: "jamur" },
+      { id: "D", text: "serangga" }
+    ],
+    answer: "B",
+    hint: "Bandingkan dengan informasi pada teks nomor 1 paragraf kedua: petani memakai pestisida untuk membasmi apa?"
+  },
+  {
+    no: 8, type: "pg",
+    stimulus: `<div class="stimulus-box">Program pengolahan sampah dapat berhasil berkat ... semua lapisan masyarakat.</div>`,
+    q: "Kata berkonsonan rangkap yang tepat untuk melengkapi kalimat tersebut adalah ....",
+    options: [
+      { id: "A", text: "Reformasi" },
+      { id: "B", text: "Proyek" },
+      { id: "C", text: "Kontribusi" },
+      { id: "D", text: "Kritikan" }
+    ],
+    answer: "C",
+    hint: "Cari kata yang memiliki konsonan rangkap (seperti 'tr') sekaligus bermakna keikutsertaan atau sumbangsih masyarakat dalam menyukseskan program."
+  },
+  {
+    no: 9, type: "pg",
+    stimulus: `<div class="stimulus-box">Pak Karman dikenal sebagai <strong>pelopor</strong> dalam kegiatan bank sampah di desanya.</div>`,
+    q: "Padanan kata “pelopor” yang tepat pada kalimat tersebut adalah ....",
+    options: [
+      { id: "A", text: "Pencetus" },
+      { id: "B", text: "Pendatang" },
+      { id: "C", text: "Pendorong" },
+      { id: "D", text: "Penyemangat" }
+    ],
+    answer: "A",
+    hint: "Pelopor berarti orang yang pertama-tama memulai atau memprakarsai suatu kegiatan baru."
+  },
+  {
+    no: 10, type: "pg",
+    stimulus: "",
+    q: "Berikut ini merupakan kelompok kata hubung urutan yang tepat adalah ....",
+    options: [
+      { id: "A", text: "selanjutnya, kemudian, setelah itu" },
+      { id: "B", text: "selanjutnya, sehingga, setelah itu" },
+      { id: "C", text: "kemudian, sehingga, oleh karena itu" },
+      { id: "D", text: "kemudian, akibatnya, setelah itu" }
+    ],
+    answer: "A",
+    hint: "Bedakan antara konjungsi kronologis/urutan waktu dengan konjungsi sebab-akibat (seperti 'sehingga', 'akibatnya', 'oleh karena itu')."
+  },
+  {
+    no: 11, type: "pg",
+    stimulus: `<div class="stimulus-box">Perhatikan paragraf berikut ini!<p>Banyak masyarakat membuang sampah rumah tangga di selokan. [...] sampah tersebut terbawa hujan dan menumpuk di beberapa titik. Selanjutnya, saluran air yang tersumbat membuat air hujan tidak bisa mengalir. [...] banjir pun terjadi.</p></div>`,
+    q: "Kata hubung yang tepat untuk melengkapi bagian rumpang secara berturut-turut adalah ....",
+    options: [
+      { id: "A", text: "akibatnya, kemudian" },
+      { id: "B", text: "akibatnya, akhirnya" },
+      { id: "C", text: "kemudian, akhirnya" },
+      { id: "D", text: "sehingga, setelah itu" }
+    ],
+    answer: "B",
+    hint: "Bagian rumpang pertama menunjukkan dampak langsung dari membuang sampah di selokan, sedangkan bagian rumpang kedua menutup rangkaian peristiwa sebagai kesimpulan akhir."
+  },
+  {
+    no: 12, type: "pg",
+    stimulus: `<div class="stimulus-box">Perhatikan teks berikut!<p>Untuk mengurangi sampah plastik, berbagai upaya perlu dilakukan. Salah satunya adalah mengurangi penggunaan plastik sekali pakai. Mengganti bahan tas belanja dengan bahan yang ramah lingkungan ikut andil dalam mengurangi sampah plastik. Masyarakat juga perlu memilah sampah dan membawa tas belanja sendiri. Sosialisasi olah sampah dilakukan pemerintah untuk menekan penggunaan plastik.</p></div>`,
+    q: "Kalimat utama teks tersebut yang tepat adalah ...",
+    options: [
+      { id: "A", text: "Sosialisasi olah sampah dilakukan pemerintah untuk menekan penggunaan plastik." },
+      { id: "B", text: "Masyarakat juga perlu memilah sampah dan membawa tas belanja sendiri." },
+      { id: "C", text: "Salah satunya adalah mengurangi penggunaan plastik sekali pakai." },
+      { id: "D", text: "Untuk mengurangi sampah plastik, berbagai upaya perlu dilakukan." }
+    ],
+    answer: "D",
+    hint: "Paragraf tersebut bersifat deduktif, yaitu pernyataan umumnya berada di awal paragraf lalu dijelaskan oleh contoh-contoh upaya di kalimat berikutnya."
+  },
+  {
+    no: 13, type: "pg",
+    stimulus: `<div class="stimulus-box">Perhatikan kalimat berikut!<br>Kalimat dasar : “Ibu merawat tanaman”</div>`,
+    q: "Pengembangan kalimat dasar dengan menambahkan keterangan waktu dan tujuan yang tepat adalah ...",
+    options: [
+      { id: "A", text: "Ibu merawat tanaman dengan menyiram setiap hari." },
+      { id: "B", text: "Ibu merawat tanaman setiap hari agar tumbuh subur." },
+      { id: "C", text: "Ibu merawat tanaman setiap hari dengan menyiram." },
+      { id: "D", text: "Ibu merawat tanaman agar tumbuh subur setiap hari." }
+    ],
+    answer: "B",
+    hint: "Pastikan urutan dan kata penghubungnya tepat: keterangan waktu (kapan dilakukan) diikuti keterangan tujuan (menggunakan kata hubung 'agar')."
+  },
+  {
+    no: 14, type: "pg",
+    stimulus: `<div class="stimulus-box">Perhatikan teks berikut!<p>Hutan kota adalah ruang hijau di wilayah perkotaan. Hutan kota berfungsi menghasilkan udara bersih dan mengurangi panas. Selain itu, hutan kota membantu menjaga keseimbangan lingkungan. Jika hutan kota rusak karena ditebang sembarangan, udara menjadi kotor dan lingkungan menjadi tidak nyaman.</p><p>Untuk menjaga hutan kota, berbagai upaya dapat dilakukan. Salah satunya masyarakat dapat menanam dan merawat pohon di lingkungan sekitar. Tidak merusak atau menebang pohon yang ada di hutan kota merupakan usaha untuk menjaga hutan kota. Jika hutan kota terjaga, lingkungan perkotaan akan sehat, sejuk, dan nyaman.</p><div style="font-size:0.85em; font-style:italic; color:#4A5568;">Sumber : Lestari, Dewi. Lingkungan Hidup dan Pelestariannya dengan perubahan</div></div>`,
+    q: "Pendapat yang sesuai untuk menanggapi teks tersebut adalah ...",
+    options: [
+      { id: "A", text: "Hutan kota dapat menghasilkan karbondioksida yang berperan dalam pertumbuhan tanaman." },
+      { id: "B", text: "Penebangan pohon secara sembarangan dapat membuat kota lebih terbuka, nyaman, dan sehat." },
+      { id: "C", text: "Hutan kota harus dirawat dan dijaga dengan baik agar lingkungan tetap sejuk dan nyaman." },
+      { id: "D", text: "Pemerintah perlu menjaga hutan kota dengan cara merawat pohon dan melakukan tebang pilih." }
+    ],
+    answer: "C",
+    hint: "Pilih tanggapan positif yang selaras dengan isi paragraf kedua tentang kewajiban merawat dan tidak menebang pohon di hutan kota."
+  },
+  {
+    no: 15, type: "pg",
+    stimulus: `<div class="stimulus-box">Perhatikan teks berikut!<p>Kebakaran hutan masih menjadi masalah utama yang dihadapi oleh masyarakat. Penyebab kebakaran hutan terbagi menjadi dua faktor yaitu faktor alam dan faktor manusia. Faktor alam diakibatkan karena lahan hutan yang kering dan adanya gesekan antara dedaunan yang menimbulkan percikan api. Faktor manusia yang menyebabkan kebakaran diantaranya membuang puntung rokok sembarangan dan pembakaran lahan atau sampah di sekitar hutan.</p><p>Dampak dari kebakaran hutan sangat berbahaya. Asap tebal yang dihasilkan menyebabkan polusi udara sehingga manusia mengalami gangguan pernapasan. Ribuan hewan juga kehilangan habitatnya karena tempat tinggal mereka juga ikut terbakar. Oleh karena itu, upaya pencegahan kebakaran hutan perlu dilakukan bersama-sama. Masyarakat bersama pemerintah dilarang membuang puntung rokok sembarangan dan pembakaran lahan atau sampah di sekitar hutan.</p></div>`,
+    q: "Berikut kesesuaian antara paragraf dengan informasi yang tepat adalah ....",
+    options: [
+      { id: "A", text: "Paragraf Pertama — Faktor alam dan manusia merupakan penyebab terjadinya kebakaran hutan saat musim kemarau." },
+      { id: "B", text: "Paragraf Kedua — Pencegahan kebakaran dapat dilakukan oleh masyarakat yang tinggal di sekitar hutan saja." },
+      { id: "C", text: "Paragraf Pertama — Penyebab utama kebakaran hutan berasal dari manusia yang sengaja membakar sampah di sekitar hutan." },
+      { id: "D", text: "Paragraf Kedua — Asap tebal pembakaran hutan dapat mempengaruhi keseimbangan ekosistem di sekitar hutan." }
+    ],
+    answer: "A",
+    hint: "Periksa kesesuaian topik utama pada paragraf pertama (faktor penyebab kebakaran hutan akibat lahan kering/kemarau dan ulah manusia)."
+  },
+  {
+    no: 16, type: "pg",
+    stimulus: `<div class="stimulus-box">Cerita panjang yang mengisahkan kehidupan tokoh secara lengkap dan memiliki banyak tokoh, peristiwa, dan masalah dalam cerita.</div>`,
+    q: "Berdasarkan pengertian tersebut, jenis teks sastra yang dimaksud adalah ....",
+    options: [
+      { id: "A", text: "Cerpen" },
+      { id: "B", text: "Drama" },
+      { id: "C", text: "Dongeng" },
+      { id: "D", text: "Novel" }
+    ],
+    answer: "D",
+    hint: "Karya prosa fiksi yang sangat panjang dengan alur kompleks dan banyak tokoh disebut..."
+  },
+  {
+    no: 17, type: "pg",
+    stimulus: `<div class="stimulus-box">Perhatikan judul cerita berikut!<br>(i) Mahabarata<br>(ii) Negeri Seberang<br>(iii) Otan dan Langlang<br>(iv) Ramayana</div>`,
+    q: "Judul cerita yang termasuk cerita Epos adalah ....",
+    options: [
+      { id: "A", text: "(i) dan (iii)" },
+      { id: "B", text: "(i) dan (iv)" },
+      { id: "C", text: "(ii) dan (iii)" },
+      { id: "D", text: "(ii) dan (iv)" }
+    ],
+    answer: "B",
+    hint: "Epos adalah wiracarita atau kisah kepahlawanan klasik yang terkenal dari kesusastraan kuno."
+  },
+  {
+    no: 18, type: "pg",
+    stimulus: `<div class="stimulus-box">Perhatikan gambar berikut!</div>`,
+    image: "soal_18.jpg",
+    q: "Paragraf cerita yang sesuai dengan gambar tersebut adalah ...",
+    options: [
+      { id: "A", text: "Andi, Citra, dan Dinda sedang membuat karya dari bahan bekas. Mereka terlihat senang mengerjakan karya tersebut. Mereka mengerjakan karya dengan berbagi tugas. Andi mencuci botol di ember berisi air, Citra menggosok kaleng dengan lap, dan Dinda memotong lidi yang ada di atas kardus." },
+      { id: "B", text: "Andi, Citra, dan Dinda sedang membuat karya dari bahan bekas. Mereka terlihat senang mengerjakan karya tersebut. Mereka mengerjakan karya dengan berbagi tugas. Andi mencuci kaleng di ember berisi air, Citra menggosok botol dengan lap, dan Dinda memotong lidi yang ada di atas kardus." },
+      { id: "C", text: "Andi, Citra, dan Dinda sedang membuat karya dari bahan bekas. Mereka terlihat sedih dengan karya tersebut. Mereka mengerjakan karya dengan bertengkar. Andi terlihat menggosok botol, Citra mencuci di ember berisi air kaleng, dan Dinda memotong lidi yang ada di atas kardus." },
+      { id: "D", text: "Andi, Citra, dan Dinda sedang membuat karya dari bahan bekas. Mereka terlihat sedih dengan karya tersebut. Mereka mengerjakan karya dengan berbagi tugas. Andi terlihat memotong lidi, Citra mencuci kaleng di ember berisi air, dan Dinda menggosok botol dengan lap." }
+    ],
+    answer: "A",
+    hint: "Amati ekspresi wajah ketiga anak pada ilustrasi serta benda yang sedang dipegang oleh masing-masing anak (ember biru, kaleng, dan gunting/kardus)."
+  },
+  {
+    no: 19, type: "pg",
+    stimulus: `<div class="stimulus-box">Perhatikan ciri-ciri teks berikut!<br>• Mengandung unsur khayalan<br>• Disampaikan secara turun-temurun.<br>• Memiliki pesan moral atau nilai kehidupan.<br>• Menampilkan hewan sebagai tokoh utama.</div>`,
+    q: "Berdasarkan ciri-ciri tersebut, jenis cerita rakyat yang dimaksud adalah ....",
+    options: [
+      { id: "A", text: "dongeng" },
+      { id: "B", text: "epos" },
+      { id: "C", text: "fabel" },
+      { id: "D", text: "sage" }
+    ],
+    answer: "C",
+    hint: "Cerita rakyat yang tokoh utamanya adalah binatang yang berperilaku seperti manusia disebut..."
+  },
+  {
+    no: 20, type: "pg",
+    stimulus: `<div class="stimulus-box"><p>Kawanan monyet sedang makan pisang di kebun. Mereka bernama Otan, Itan, dan Atin. Mereka makan sambil bercanda. Tidak terlihat pemilik kebun ada di sekitar tempat itu. Namun, Otan ingat akan pesan ibu dan ayahnya di rumah. Mereka tidak boleh makan terlalu banyak dan berlama-lama di kebun. Jika sudah kenyang mereka harus segera pulang. Otan mengajak teman-temannya untuk segera pulang. Namun, Itan dan Atin masih ingin bermain-main. Akhirnya Otan pulang sendirian.</p></div>`,
+    q: "Akhir dari cerita tersebut adalah ….",
+    options: [
+      { id: "A", text: "Atin tertangkap oleh pemilik kebun" },
+      { id: "B", text: "Itan dan Atin ditinggalkan oleh Otan" },
+      { id: "C", text: "Itan dan Atin kekenyangan makan pisang" },
+      { id: "D", text: "Otan marah dan meninggalkan teman-teman" }
+    ],
+    answer: "B",
+    hint: "Baca kalimat terakhir paragraf: ketika Otan pulang sendirian, apa yang terjadi pada Itan dan Atin?"
+  },
+  {
+    no: 21, type: "pg",
+    stimulus: `<div class="stimulus-box"><div style="font-weight:700; font-size:0.9em; color:#718096; margin-bottom:6px;">Perhatikan cerita berikut! Teks Cerita untuk Nomor 21 – 22</div><p>Taka adalah anak yang rajin dan ulet. Setiap hari ia menitipkan roti di kantin sekolah. Ia juga mampir di warung milik Bu Minah untuk menitipkan roti. Roti tersebut buatan ibunya. Pagi ini ia tidak membawa kue karena ibunya sedang banyak pesanan. Ia langsung menuju ke kelas. Namun sebelum sampai di kelas, Taka dipanggil Bu Sari ke ruang guru untuk membawakan alat peraga. Setelah sampai di kelas, Budi meletakkan alat peraga itu di dekat meja guru.</p></div>`,
+    q: "Tokoh utama dalam cerita tersebut adalah ....",
+    options: [
+      { id: "A", text: "Taka" },
+      { id: "B", text: "Sari" },
+      { id: "C", text: "Minah" },
+      { id: "D", text: "Guru" }
+    ],
+    answer: "A",
+    hint: "Tokoh utama adalah tokoh yang paling sering diceritakan dari awal hingga akhir cerita."
+  },
+  {
+    no: 22, type: "pg",
+    stimulus: `<div class="stimulus-box">Perhatikan latar tempat berikut!<br>(1) kelas &nbsp;&nbsp;&nbsp;&nbsp; (4) ruang guru<br>(2) rumah &nbsp;&nbsp;&nbsp; (5) kantin sekolah<br>(3) warung</div>`,
+    q: "Latar tempat cerita tersebut adalah ….",
+    options: [
+      { id: "A", text: "(1) dan (3)" },
+      { id: "B", text: "(2) dan (3)" },
+      { id: "C", text: "(1) dan (4)" },
+      { id: "D", text: "(4) dan (5)" }
+    ],
+    answer: "C",
+    hint: "Fokus pada tempat kejadian yang dialami Taka pada pagi hari itu sesuai bagian akhir teks nomor 21."
+  },
+  {
+    no: 23, type: "pg",
+    stimulus: `<div class="stimulus-box"><div style="font-weight:700; font-size:0.9em; color:#718096; margin-bottom:6px;">Perhatikan cerita berikut!</div><p>“Aku harus bergegas ibu sudah memanggilku berkali-kali” ujar Nina.</p><p>Ibu menyuruh Nina untuk ikut perang ketupat, tapi Nina tidak mau. Kak Zaki selalu membual dan mengejekku bahwa Nina akan kalah. Ibu memintaku meminta songket sebelum ke acara perang ketupat. Perang ketupat adalah tradisi untuk menjaga hubungan baik antara umat hindu dan muslim di suku Sasak.</p><p>“Sret, Sret, slut songketku jadi” ujar Nina.</p><p>Perang ketupat pun dimulai. Ramai orang berdatangan untuk berebut ketupat. Nina berdesakan dengan semua orang untuk berebut ketupat. Dengan sekuat tenaga dan kelincahan, Nina berhasil mendapatkan ketupat.</p><p>“Horee aku menang, ketupatku lebih banyak dari kak Zaki” seru Nina.</p><div style="font-size:0.85em; font-style:italic; color:#4A5568;">Sumber : Juwita, Indri. Perang Topat Buku Digital Kemdikbud dengan Perubahan</div></div>`,
+    q: "Nilai yang menonjol dalam cerita tersebut adalah nilai ....",
+    options: [
+      { id: "A", text: "Sosial" },
+      { id: "B", text: "Moral" },
+      { id: "C", text: "Budaya" },
+      { id: "D", text: "Agama" }
+    ],
+    answer: "C",
+    hint: "Perhatikan unsur tradisi daerah (Perang Ketupat di suku Sasak dan kain songket) yang menjadi inti cerita."
+  },
+  {
+    no: 24, type: "pg",
+    stimulus: `<div class="stimulus-box"><div style="font-weight:700; font-size:0.9em; color:#718096; margin-bottom:6px;">Perhatikan cerita berikut! Cerita untuk soal nomor 24 – 25</div><p>Pada jaman dahulu hiduplah sepasang suami istri di Bali. Mereka memohon kepada tuhan agar diberikan keturunan. Doa mereka pun dikabulkan. Lahirlah seorang anak laki-laki yang mereka beri nama Kebo Iwa. Kebo Iwa terkenal suka makan banyak. Orang tuanya tidak mampu memenuhi keinginan makan anaknya.</p><p>Kebo Iwa meminta-minta ke tetangganya untuk berbagi makanan padanya. Suatu hari tetangganya sudah tidak sanggup lagi memenuhi keinginan Kebo Iwa. Kebo Iwa murka dan mengobrak-abrik rumah tetangganya. Akhirnya, tetangganya berdoa memohon pertolongan pada tuhan. Doa mereka pun dikabulkan tempat tinggal Kebo Iwa dikutuk tuhan berubah menjadi sebuah danau.</p></div>`,
+    q: "Amanat yang terkandung dalam cerita tersebut adalah ...",
+    options: [
+      { id: "A", text: "Keserakahan akan merugikan diri sendiri dan orang lain" },
+      { id: "B", text: "Kemarahan akan selalu memberikan kita banyak makanan" },
+      { id: "C", text: "Pantang menyerah dan berusaha dalam meminta makanan" },
+      { id: "D", text: "Bersyukur dan berdoa kepada tuhan agar diberikan makanan" }
+    ],
+    answer: "A",
+    hint: "Lihat akibat buruk yang diterima Kebo Iwa dan warga sekitar karena sifat rakus serta pemarah Kebo Iwa."
+  },
+  {
+    no: 25, type: "pg",
+    stimulus: "",
+    q: "Alasan tetangganya memohon pertolongan pada tuhan dalam cerita Kebo Iwa tersebut adalah ...",
+    options: [
+      { id: "A", text: "menunjukkan rasa iba kepada Kebo Iwa." },
+      { id: "B", text: "merasa takut kehilangan tempat tinggalnya." },
+      { id: "C", text: "ingin memperoleh kekuatan seperti Kebo Iwa." },
+      { id: "D", text: "tidak sanggup memenuhi permintaan Kebo Iwa." }
+    ],
+    answer: "D",
+    hint: "Cermati kalimat kedua hingga keempat pada paragraf kedua cerita Kebo Iwa di nomor sebelumnya."
+  },
+  {
+    no: 26, type: "pg",
+    stimulus: `<div class="stimulus-box">Perhatikan kalimat berikut!<br><strong>Paman adalah tangan kanan kakek.</strong></div>`,
+    q: "Makna <strong>tangan kanan</strong> pada kalimat tersebut adalah orang yang mendapat ....",
+    options: [
+      { id: "A", text: "kegagalan" },
+      { id: "B", text: "keberhasilan" },
+      { id: "C", text: "kepercayaan" },
+      { id: "D", text: "keberuntungan" }
+    ],
+    answer: "C",
+    hint: "Ungkapan 'tangan kanan' berarti orang yang paling diandalkan dan dipercaya untuk membantu pekerjaan."
+  },
+  {
+    no: 27, type: "pg",
+    stimulus: "",
+    q: "Berikut kalimat yang mengandung makna <strong>denotasi</strong> adalah ...",
+    options: [
+      { id: "A", text: "Wajahnya bersinar cerah saat menerima hadiah." },
+      { id: "B", text: "Aku suka memandang senyum manis adikku." },
+      { id: "C", text: "Hatinya hancur melihat bonekanya hilang." },
+      { id: "D", text: "Rumahnya hancur setelah terkena banjir." }
+    ],
+    answer: "D",
+    hint: "Makna denotasi adalah makna sebenarnya (lugas), bukan kiasan. Bandingkan kata 'hancur' pada perasaan hati dengan kondisi bangunan fisik."
+  },
+  {
+    no: 28, type: "pg",
+    stimulus: `<div class="stimulus-box"><div style="font-weight:700; font-size:0.9em; color:#718096; margin-bottom:6px;">Perhatikan cerita berikut! Cerita untuk soal nomor 28 dan 29</div><p>Mufi adalah anak yatim. Ia hanya tinggal bersama ibunya. Setiap hari ia membantu berjualan gorengan untuk membiayai sekolahnya. Ia tidak pernah malu dan marah, jika ia diejek oleh teman-temannya. Mufi terkenal sebagai bintang kelas. Ia selalu rajin belajar dan mendapat nilai yang bagus.</p><p>Mufi bercita-cita ingin menjadi dokter suatu saat nanti. Ibunya berpesan bahwa biaya untuk menjadi dokter tentu tidak murah. Ia bertekad sekeras batu untuk menabung dan selalu rajin belajar agar kelak mendapat beasiswa untuk menjadi dokter. Doa dan semangat dari Ibunya akan ia genggam untuk meraih cita-citanya di masa depan.</p></div>`,
+    q: "Makna ungkapan <strong>tekad sekeras batu</strong> pada cerita tersebut adalah memiliki ....",
+    options: [
+      { id: "A", text: "kemauan kuat" },
+      { id: "B", text: "Hati keras" },
+      { id: "C", text: "Badan kuat" },
+      { id: "D", text: "Batu keras" }
+    ],
+    answer: "A",
+    hint: "Batu melambangkan sifat kokoh dan tidak mudah goyah dalam niat."
+  },
+  {
+    no: 29, type: "pg",
+    stimulus: `<div class="stimulus-box">Teks cerita Mufi (sama seperti soal nomor 28).</div>`,
+    q: "Pernyataan yang sesuai dengan cerita tersebut adalah ...",
+    options: [
+      { id: "A", text: "Paragraf satu dan dua mengandung makna denotasi" },
+      { id: "B", text: "Paragraf satu dan dua mengandung makna konotasi" },
+      { id: "C", text: "Paragraf satu saja yang mengandung makna konotasi" },
+      { id: "D", text: "Paragraf dua saja yang mengandung makna denotasi" }
+    ],
+    answer: "B",
+    hint: "Periksa ungkapan kiasan di paragraf 1 ('bintang kelas') dan di paragraf 2 ('tekad sekeras batu', 'doa dan semangat akan ia genggam')."
+  },
+  {
+    no: 30, type: "mcma",
+    stimulus: `<div class="stimulus-box">Perhatikan teks berikut!<p>Petir adalah kilatan cahaya yang diakibatkan oleh perbedaan muatan listrik antara awan dengan tanah. Gesekan antara muatan listrik membentuk tegangan listrik yang tinggi. Peristiwa ini menimbulkan kilatan petir yang disertai suara guntur. Petir berbahaya bagi manusia dan lingkungan. Hal ini menyebabkan kebakaran, merusak bangunan, bahkan kematian. Oleh karena itu, ketika ada petir kita dianjurkan untuk tetap berada di dalam rumah atau tempat yang aman.</p></div>`,
+    q: "Berilah tanda centang (√) pada pendapat yang mendukung teks tersebut dengan benar! (Jawaban benar lebih dari satu)",
+    items: [
+      "i. Petir berbahaya bagi manusia dan hewan karena mengakibatkan kebakaran.",
+      "ii. Gesekan antara muatan listrik menimbulkan suara guntur dan kilatan petir.",
+      "iii. Kita dianjurkan untuk berteduh di tempat yang aman ketika terjadi petir."
+    ],
+    answer: ["S", "B", "B"],
+    hint: "Bandingkan tiap pernyataan dengan kalimat pada teks: apakah teks menyebut 'hewan'? Cek kalimat ke-2, ke-3, dan kalimat terakhir."
+  },
+  {
+    no: 31, type: "mcma",
+    stimulus: `<div class="stimulus-box">Perhatikan gambar berikut!</div>`,
+    image: "soal _31.png",
+    q: "Kegiatan pada gambar tersebut merupakan aksi menyelamatkan lingkungan yang memberikan dampak positif. Berilah tanda centang (√) pada pernyataan yang merupakan dampak positif sesuai gambar dengan benar! (Jawaban benar lebih dari satu)",
+    items: [
+      "i. mengurangi pencemaran tanah serta menjaga keindahan lingkungan",
+      "ii. mengurangi pemborosan sumber daya alam serta mencegah efek rumah kaca",
+      "iii. mengurangi polusi udara serta mencegah penumpukan sampah sumber penyakit"
+    ],
+    answer: ["B", "S", "B"],
+    hint: "Amati kegiatan menyapu dan mengumpulkan sampah daun kering di halaman: dampak langsungnya berkaitan dengan kebersihan tanah, udara (jika tidak dibakar sembarangan), dan pencegahan sarang penyakit."
+  },
+  {
+    no: 32, type: "mcma",
+    stimulus: `<div class="stimulus-box"><div style="font-weight:700; font-size:0.9em; color:#718096; margin-bottom:6px;">Perhatikan cuplikan cerita berikut! (untuk soal nomor 32 – 33)</div><p>Asyik! Ega diberi uang oleh bapak karena sudah membantu panen bandeng. Ega mau beli sepatu baru. Ia minta Dani menemaninya ke pasar. Mereka akan menumpang kapal yang membawa hasil panen bandeng. Dani menyetujui ide Ega dan bersedia menemani Ega. Kebetulan tas sekolahnya juga sudah pudar warnanya, tetapi Dani harus memecahkan celengannya lebih dulu agar ikut membeli.</p><p>Ega membantu Dani memecah celengan. Ega memisahkan uangnya di pinggir kasur agar tidak tercampur dengan uang Dani. Berkali-kali Ega lupa sampai mana hitungannya. Karena gemas, Dani memberinya kertas dan pensil untuk mencatat. Kalau begini Ega lebih mudah mengingat.</p><p>Delapan puluh enam ribu rupiah. Uang kertas ditumpuk dan uang recehnya dimasukkan ke dalam kantong plastik. Lantas, Ega dan Dani menuju ke kapal. Ketika kapal hendak berangkat, Ega memekik mengagetkan seisi kapal. “Uangku! Uangku ketinggalan di atas kasur Dani!”. Secepat kilat Ega melompat keluar kapal dan berlari untuk mengambil uang ke rumah Dani. “Kalau uang tidak dibawa, mana bisa aku beli sepatu baru, teriak Ega”.</p><div style="font-size:0.85em; font-style:italic; color:#4A5568;">Sumber : buku nonteks kemdikbud berjudul ini atau itu karya Barbara Eni & Singgih Cahyo dengan Perubahan</div></div>`,
+    q: "Berilah tanda centang (√) pada pernyataan yang menyatakan sifat tokoh! (Jawaban lebih dari satu)",
+    items: [
+      "i. Ega adalah anak yang pelupa dan ceroboh",
+      "ii. Dani adalah anak yang pelupa dan rajin",
+      "iii. Dani adalah anak yang teliti dan rajin"
+    ],
+    answer: ["B", "S", "B"],
+    hint: "Ingat siapa yang lupa menghitung uang dan meninggalkan uang di kasur, serta siapa yang rajin menabung dan teliti mencatat."
+  },
+  {
+    no: 33, type: "bs",
+    stimulus: `<div class="stimulus-box">Berdasarkan teks cerita Ega dan Dani (nomor 32).</div>`,
+    q: "Tentukan <strong>Benar</strong> atau <strong>Salah</strong> untuk setiap pernyataan yang sesuai cuplikan cerita!",
+    rows: [
+      "Ega dan Dani berangkat menuju Pasar dengan menumpang kapal.",
+      "Ega dan Dani menghitung uang celengan di Rumah Ega.",
+      "Hasil panen bandeng mereka jual agar dapat membeli tas baru."
+    ],
+    answer: ["B", "S", "S"],
+    hint: "Cek siapa pemilik kasur tempat menghitung uang ('di atas kasur Dani') dan siapa pemilik hasil panen bandeng ('bapak Ega')."
+  },
+  {
+    no: 34, type: "bs",
+    stimulus: `<div class="stimulus-box">Berdasarkan unsur intrinsik cerita Ega dan Dani (nomor 32).</div>`,
+    q: "Tentukan <strong>Benar</strong> atau <strong>Salah</strong> untuk setiap pernyataan yang sesuai dengan unsur sebuah cerita!",
+    rows: [
+      "Jenis cerita tersebut adalah legenda.",
+      "Latar tempat cerita tersebut adalah kapal dan kamar Dani.",
+      "Nilai yang terkandung dalam cerita tersebut adalah Nilai religius atau keagamaan."
+    ],
+    answer: ["S", "B", "S"],
+    hint: "Legenda adalah asal-usul tempat, sedangkan cerita Ega & Dani adalah cerita anak sehari-hari tentang persahabatan (nilai sosial)."
+  },
+  {
+    no: 35, type: "bs",
+    stimulus: `<div class="stimulus-box">Perhatikan kalimat dasar dan pertanyaan berikut!<br><strong>Kalimat dasar:</strong> Anak-anak menjaga lingkungan<br><strong>Pertanyaan:</strong> Apa tujuan mereka menjaga lingkungan?</div>`,
+    q: "Tentukan <strong>Benar</strong> atau <strong>Salah</strong> untuk setiap pernyataan berikut yang merupakan pengembangan kalimat dasar sesuai pertanyaan tujuan!",
+    rows: [
+      "Anak-anak menjaga lingkungan dengan membawa sapu.",
+      "Anak-anak menjaga lingkungan setiap hari.",
+      "Anak-anak menjaga lingkungan agar tetap bersih dan sehat."
+    ],
+    answer: ["S", "S", "B"],
+    hint: "Kata hubung penanda keterangan tujuan adalah 'agar' atau 'supaya', bukan keterangan alat ('dengan') atau waktu ('setiap hari')."
+  },
+  {
+    no: 36, type: "order",
+    stimulus: `<div class="stimulus-box">Perhatikan beberapa paragraf berikut ini!<br><strong>(i)</strong> Hujan asam dapat merusak lingkungan karena air hujan dapat merusak tanaman. Kesuburan tanah juga dapat menurun dengan adanya hujan asam. Selain itu, sungai dan danau juga dapat tercemar karena aliran hujan asam. Bangunan dan benda yang tersusun dari logam dapat cepat rusak karena hujan asam.<br><br><strong>(ii)</strong> Untuk mengurangi hujan asam, kita perlu menjaga kebersihan udara. Kita dapat mengurangi penggunaan kendaraan bermotor. Pabrik industri harus mengurangi asap berbahaya bagi udara. Dengan begitu, lingkungan terbebas dari hujan asam, bersih, dan tetap sehat.<br><br><strong>(iii)</strong> Hujan asam adalah hujan yang mengandung zat berbahaya yang diakibatkan oleh udara yang tercemar. Udara tercemar bersumber dari asap kendaraan dan pabrik. Asap tersebut mengandung gas yang bercampur dengan air di udara. Campuran ini turun bersama hujan.</div>`,
+    q: "Pilih susunan urutan paragraf berikut agar menjadi teks eksplanasi yang runtut (Pernyataan Umum → Deretan Penjelas/Dampak → Interpretasi/Solusi)!",
+    options: [
+      { id: "A", text: "iii – i – ii" },
+      { id: "B", text: "i – ii – iii" },
+      { id: "C", text: "iii – ii – i" },
+      { id: "D", text: "ii – i – iii" }
+    ],
+    answer: "A",
+    hint: "Mulailah dengan paragraf definisi umum ('Hujan asam adalah...'), lalu dampaknya, dan akhiri dengan solusi/upaya menguranginya."
+  },
+  {
+    no: 37, type: "essay_cause",
+    stimulus: `<div class="stimulus-box">Konjungsi sebab-akibat adalah kata penghubung yang menyatakan hubungan sebab dan akibat, seperti: <em>sebab, karena, akibatnya, sehingga, oleh karena itu</em>.</div>`,
+    q: "Tuliskan 2 kalimat menggunakan konjungsi sebab akibat!",
+    answer: "KEYWORDS",
+    hint: "Pastikan kamu menuliskan 2 kalimat lengkap yang di dalamnya terdapat kata penghubung seperti 'karena', 'sebab', 'akibatnya', 'sehingga', atau 'oleh karena itu'."
+  },
+  {
+    no: 38, type: "match",
+    stimulus: `<div class="stimulus-box">Pasangkan pengertian di sebelah kiri dengan jenis nilai-nilai dalam cerita rakyat di sebelah kanan dengan tepat!</div>`,
+    q: "Pilih pasangan jenis nilai cerita yang sesuai untuk setiap pernyataan:",
+    pairs: [
+      { label: "1. Nilai yang menampilkan tradisi, kebiasaan atau adat yang berlaku di suatu daerah.", options: ["Nilai Moral", "Nilai Kebudayaan", "Nilai Sosial"] },
+      { label: "2. Nilai yang menggambarkan sikap saling membantu, kerjasama, dan peduli sesama.", options: ["Nilai Moral", "Nilai Kebudayaan", "Nilai Sosial"] },
+      { label: "3. Nilai yang menunjukkan perilaku tokoh yang jujur, bertanggung jawab, dan dapat dipercaya.", options: ["Nilai Moral", "Nilai Kebudayaan", "Nilai Sosial"] }
+    ],
+    answer: ["Nilai Kebudayaan", "Nilai Sosial", "Nilai Moral"],
+    hint: "Adat/tradisi berkaitan dengan budaya, kerja sama antarmanusia berkaitan dengan sosial, dan budi pekerti/kejujuran berkaitan dengan moral."
+  },
+  {
+    no: 39, type: "essay_amanat",
+    stimulus: `<div class="stimulus-box"><div style="font-weight:700; font-size:0.9em; color:#718096; margin-bottom:6px;">Perhatikan cerita berikut! Cerita untuk soal no 39 dan 40</div><p class="stimulus-title">Sepatu Rangrang</p><p>Rangrang si semut akan mengikuti lomba lari yang akan dilaksanakan 4 hari lagi. Setiap hari Rangrang semangat untuk berlatih berlari agar bisa memenangkan lomba. Tanpa sengaja Rangrang terantuk batu dan jatuh, alhasil sepatunya sobek. Rangrang memutuskan untuk membeli sepatu baru, sayangnya saat membuka celengan uangnya tidak cukup.</p><p>Tidak kehabisan akal, ia mulai mencari tambahan uang untuk membeli sepatu baru yang ia impikan. Ia menuliskan sesuatu pada karton, “menerima jasa bersih-bersih”. Satu persatu tetangga Rangrang melihat tulisan tersebut dan menggunakan jasa Rangrang. Mulai dari jasa menyapu halaman, membersihkan ilalang, dan membuang sampah.</p><p>Hasil kerja Rangrang sudah terkumpul, satu persatu ia menghitung uang koin yang ia dapatkan. Ia sedih ternyata uangnya belum juga cukup untuk membeli sepatu baru. Rangrang punya ide, ia bergegas menuju ke pasar untuk berniat membeli sepatu bekas. Pasang demi pasang ia coba, masih belum ada yang cukup untuk kaki Rangrang. Rangrang tertunduk lemas melewati kios jahit sepatu, seketika ia baru menyadari bahwa sepatunya masih bisa diperbaiki. Akhirnya Rangrang bisa mengikuti lomba lari.</p><div style="font-size:0.85em; font-style:italic; color:#4A5568;">Sumber : Sartika, Dewi. Sepatu Rangrang Buku Digital Kemdikbud dengan Perubahan</div></div>`,
+    q: "Tuliskan amanat dari cerita tersebut!",
+    answer: "KEYWORDS",
+    hint: "Tuliskan pesan moral tentang sikap pantang menyerah, kreatif mencari solusi, atau memanfaatkan/memperbaiki barang yang masih layak pakai."
+  },
+  {
+    no: 40, type: "essay_nilai",
+    stimulus: `<div class="stimulus-box">Berdasarkan cerita “Sepatu Rangrang” pada soal nomor 39.</div>`,
+    q: "Tuliskan nilai ketekunan dan pendidikan yang tercermin dari cerita tersebut!",
+    answer: "KEYWORDS",
+    hint: "Sebutkan contoh usaha keras Rangrang bekerja/menabung (ketekunan) dan ide kreatif memperbaiki sepatu/hemat uang (pendidikan)."
+  }
+];
+
+// ================= 3. STATE & STORAGE =================
+const DEFAULT_SHEETS_URL = "https://script.google.com/macros/s/AKfycbwMan1_CEEl6svdp0TRI5K2Nu5nTzysRnYBbbsobDxJAlNq9N27722aWboHQ3JhuYn9og/exec";
+const STORAGE_KEYS = {
+  DEVICE_ID: "cbt_bindo_device_id",
+  LOCKED_STUDENT: "cbt_bindo_locked_student",
+  ATTEMPTS: "cbt_bindo_attempts",
+  LOGS: "cbt_bindo_activity_logs",
+  SHEETS_URL: "cbt_bindo_sheets_url"
+};
+
+let deviceId = "";
+let currentStudent = null;
+let currentAbsen = "";
+let currentAttempt = 1;
+let currentQIndex = 0;
+let userAnswers = {};
+let shuffledOptionsMap = {};
+let fontSize = 18;
+let audioCtx = null;
+let bgmPlaying = false;
+let bgmInterval = null;
+
+// ================= 4. INITIALIZATION =================
+window.onload = function() {
+  initDeviceId();
+  populateStudentDropdown();
+  checkDeviceLock();
+  setupSecretAdmin();
+};
+
+function initDeviceId() {
+  let savedId = localStorage.getItem(STORAGE_KEYS.DEVICE_ID);
+  if (!savedId) {
+    const rand = Math.random().toString(36).substring(2, 8).toUpperCase();
+    const timePart = Date.now().toString(36).slice(-4).toUpperCase();
+    savedId = `DEV-${rand}-${timePart}`;
+    localStorage.setItem(STORAGE_KEYS.DEVICE_ID, savedId);
+  }
+  deviceId = savedId;
+  document.getElementById("display-device-id").innerText = deviceId;
+}
+
+function populateStudentDropdown() {
+  const select = document.getElementById("student-select");
+  STUDENTS_DATA.forEach(s => {
+    const opt = document.createElement("option");
+    opt.value = s.name;
+    opt.textContent = s.name;
+    select.appendChild(opt);
+  });
+}
+
+function checkDeviceLock() {
+  const lockedName = localStorage.getItem(STORAGE_KEYS.LOCKED_STUDENT);
+  if (lockedName) {
+    const select = document.getElementById("student-select");
+    select.value = lockedName;
+    select.disabled = true;
+    document.getElementById("locked-notice").classList.remove("hidden");
+  }
+}
+
+// ================= 5. SOUND EFFECTS & CHEERFUL KIDS BGM (WEB AUDIO API) =================
+function initAudio() {
+  if (!audioCtx) {
+    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  }
+}
+
+function playTone(freq, duration, type = "sine", vol = 0.12) {
+  try {
+    initAudio();
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+    gain.gain.setValueAtTime(vol, audioCtx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+    osc.start();
+    osc.stop(audioCtx.currentTime + duration);
+  } catch (e) {}
+}
+
+function playClickSound() { playTone(523.25, 0.1, "triangle", 0.15); }
+function playSuccessSound() {
+  [523.25, 659.25, 783.99, 1046.50].forEach((f, i) => {
+    setTimeout(() => playTone(f, 0.25, "triangle", 0.18), i * 110);
+  });
+}
+function playAlertSound() {
+  [330, 261.63].forEach((f, i) => {
+    setTimeout(() => playTone(f, 0.3, "sawtooth", 0.12), i * 180);
+  });
+}
+
+function toggleBGM() {
+  initAudio();
+  const btn1 = document.getElementById("bgm-btn");
+  const btn2 = document.getElementById("exam-bgm-btn");
+  if (bgmPlaying) {
+    bgmPlaying = false;
+    clearInterval(bgmInterval);
+    btn1.innerText = "🎵 Musik: OFF";
+    btn2.innerText = "🎵";
+  } else {
+    bgmPlaying = true;
+    btn1.innerText = "🎶 Musik: ON";
+    btn2.innerText = "🎶";
+    const melody = [523, 587, 659, 523, 659, 784, 659, 587, 523, 659, 587, 493, 523];
+    let step = 0;
+    bgmInterval = setInterval(() => {
+      if (!bgmPlaying) return;
+      playTone(melody[step % melody.length], 0.28, "sine", 0.05);
+      step++;
+    }, 450);
+  }
+}
+
+function speakText(text) {
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'id-ID';
+    utter.rate = 0.98;
+    window.speechSynthesis.speak(utter);
+  }
+}
+
+// ================= 6. LOGGING & SPREADSHEET SYNC =================
+function logActivity(activity, remedialScore = "-", correctCount = "-", wrongCount = "-", status = "-", detail = "") {
+  const logs = JSON.parse(localStorage.getItem(STORAGE_KEYS.LOGS) || "[]");
+  const entry = {
+    timestamp: new Date().toLocaleString("id-ID"),
+    deviceId: deviceId,
+    studentName: currentStudent ? currentStudent.name : "-",
+    absen: currentAbsen || "-",
+    initialScore: currentStudent ? currentStudent.score : "-",
+    attempt: currentAttempt,
+    activity: activity,
+    remedialScore: remedialScore,
+    correctCount: correctCount,
+    wrongCount: wrongCount,
+    status: status,
+    detail: detail
+  };
+  logs.unshift(entry);
+  localStorage.setItem(STORAGE_KEYS.LOGS, JSON.stringify(logs));
+
+  // Sync to Google Sheets (Paten / Permanent Webhook URL)
+  const sheetsUrl = DEFAULT_SHEETS_URL;
+  if (sheetsUrl && sheetsUrl.startsWith("http")) {
+    fetch(sheetsUrl, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(entry)
+    }).catch(() => {});
+  }
+}
+
+// ================= 7. LOGIN & STATUS VERIFICATION =================
+function handleLogin() {
+  playClickSound();
+  const lockedName = localStorage.getItem(STORAGE_KEYS.LOCKED_STUDENT);
+  const selectedName = lockedName || document.getElementById("student-select").value;
+  const absenVal = document.getElementById("absen-input").value.trim();
+
+  if (!selectedName) {
+    alert("Silakan pilih nama siswa terlebih dahulu!");
+    return;
+  }
+  if (!absenVal) {
+    alert("Silakan isi nomor absen kamu!");
+    return;
+  }
+
+  // Lock device strictly to this 1 student
+  localStorage.setItem(STORAGE_KEYS.LOCKED_STUDENT, selectedName);
+  checkDeviceLock();
+
+  currentStudent = STUDENTS_DATA.find(s => s.name === selectedName);
+  currentAbsen = absenVal;
+
+  const attemptsMap = JSON.parse(localStorage.getItem(STORAGE_KEYS.ATTEMPTS) || "{}");
+  currentAttempt = (attemptsMap[selectedName] || 0);
+
+  document.getElementById("login-screen").classList.add("hidden");
+  document.getElementById("status-screen").classList.remove("hidden");
+
+  const statusContainer = document.getElementById("status-content");
+
+  // Target KKM: Nilai akhir > 80 (80 ke bawah ikut remedial, sesuai narasi "diatas 80" & "dibawah 80" — catatan: Fabrizio nilai 80 -> kita cek aturan: "apabila nilai akhirnya telah mencapai diatas 80... sedangkan dibawah 80").
+  // Agar akurat dengan pernyataan "mencapai diatas 80" vs "nilai yang masih dibawah 80": >= 80 tuntas atau > 80? Teks user: "dari nilai yang masih dibawah 80... apabila nilai akhirnya telah mencapai diatas 80... tidak perlu mengikuti perbaikan". Untuk nilai 80 pas (Fabrizio), >= 80 sudah mencapai KKM 80! Mari kita set >= 80 tuntas KKM agar adil dan konsisten dengan "nilai dibawah 80".
+  if (currentStudent.score >= 80) {
+    playSuccessSound();
+    const msg = `Selamat ${currentStudent.name}! Hasil nilai Ujian PSAS Bahasa Indonesia kemarin mencapai ${currentStudent.score} (di atas KKM), sehingga kamu tidak perlu mengikuti perbaikan.`;
+    speakText(msg);
+    logActivity("Login - Tuntas KKM (Tidak Perlu Remedial)", currentStudent.score, "-", "-", "TUNTAS");
+
+    statusContainer.innerHTML = `
+      <div class="status-box status-pass">
+        <div style="font-size:54px; margin-bottom:8px;">🎉🏆🌟</div>
+        <div class="score-circle">
+          <span>Nilai PSAS</span>
+          <strong>${currentStudent.score}</strong>
+        </div>
+        <h2 style="font-size:24px; color:#1E4620; margin-bottom:10px;">SELAMAT, ${currentStudent.name}!</h2>
+        <p style="font-size:16px; font-weight:700; color:#1E4620; line-height:1.5; margin-bottom:22px;">
+          Hasil nilai Ujian PSAS Bahasa Indonesia kemarin telah mencapai target KKM (<strong>${currentStudent.score}</strong>), sehingga kamu <strong>tidak perlu mengikuti perbaikan</strong>!
+        </p>
+        <button class="btn-primary btn-purple" onclick="finishNonRemedial()">🏠 AKHIRI REMIDIAL & KEMBALI KE HOME</button>
+      </div>
+    `;
+  } else {
+    playAlertSound();
+    const msg = `Perhatian ${currentStudent.name}. Nilai ujian PSAS Bahasa Indonesia kemarin adalah ${currentStudent.score}, belum tuntas KKM, sehingga perlu dilakukan perbaikan.`;
+    speakText(msg);
+    logActivity("Login - Wajib Remedial", "-", "-", "-", "BELUM TUNTAS");
+
+    statusContainer.innerHTML = `
+      <div class="status-box status-fail">
+        <div style="font-size:50px; margin-bottom:8px;">📢📝💪</div>
+        <div class="score-circle">
+          <span>Nilai PSAS</span>
+          <strong style="color:#E53E3E;">${currentStudent.score}</strong>
+        </div>
+        <h2 style="font-size:24px; margin-bottom:10px;">PERLU PERBAIKAN (REMIDIAL)</h2>
+        <p style="font-size:16px; font-weight:700; line-height:1.5; margin-bottom:22px;">
+          Halo <strong>${currentStudent.name}</strong> (Absen ${currentAbsen}), nilai ujian PSAS Bahasa Indonesia kemarin (<strong>${currentStudent.score}</strong>) <strong>belum tuntas KKM</strong>, sehingga perlu dilakukan perbaikan.<br>
+          Target nilai lulus minimal adalah <strong>80</strong>. Semangat ya!
+        </p>
+        <button class="btn-primary" style="background:#FFE66D; color:var(--dark);" onclick="startRemedialExam()">✍️ MULAI PERBAIKAN SEKARANG</button>
+      </div>
+    `;
+  }
+}
+
+function finishNonRemedial() {
+  playClickSound();
+  window.speechSynthesis.cancel();
+  logActivity("Akhiri Remedial (Kembali ke Home)", currentStudent.score, "-", "-", "SELESAI");
+  document.getElementById("status-screen").classList.add("hidden");
+  document.getElementById("login-screen").classList.remove("hidden");
+  document.getElementById("absen-input").value = "";
+  checkDeviceLock();
+}
+
+// ================= 8. CBT EXAM ENGINE =================
+function shuffleArray(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function startRemedialExam() {
+  playClickSound();
+  window.speechSynthesis.cancel();
+
+  // Increment attempt count per student ID
+  const attemptsMap = JSON.parse(localStorage.getItem(STORAGE_KEYS.ATTEMPTS) || "{}");
+  currentAttempt = (attemptsMap[currentStudent.name] || 0) + 1;
+  attemptsMap[currentStudent.name] = currentAttempt;
+  localStorage.setItem(STORAGE_KEYS.ATTEMPTS, JSON.stringify(attemptsMap));
+
+  // Reset answers & shuffle ONLY answer options (questions remain in exact order 1-40)
+  userAnswers = {};
+  shuffledOptionsMap = {};
+  QUESTIONS.forEach(q => {
+    if (q.type === "pg" || q.type === "order") {
+      shuffledOptionsMap[q.no] = shuffleArray(q.options);
+    }
+  });
+
+  currentQIndex = 0;
+  document.getElementById("exam-student-name").innerText = currentStudent.name;
+  document.getElementById("exam-student-absen").innerText = currentAbsen;
+  document.getElementById("exam-attempt-num").innerText = currentAttempt;
+
+  document.getElementById("status-screen").classList.add("hidden");
+  document.getElementById("result-screen").classList.add("hidden");
+  document.getElementById("home-top-bar").classList.add("hidden");
+  document.getElementById("exam-screen").classList.remove("hidden");
+
+  // Auto Fullscreen
+  requestFullScreenSafe();
+  logActivity(`Memulai Ujian Remedial (Percobaan ke-${currentAttempt})`, "-", "-", "-", "MENGERJAKAN");
+
+  buildNavGrid();
+  renderQuestion(0);
+}
+
+function requestFullScreenSafe() {
+  const elem = document.documentElement;
+  if (elem.requestFullscreen) {
+    elem.requestFullscreen().catch(() => {});
+  } else if (elem.webkitRequestFullscreen) {
+    elem.webkitRequestFullscreen();
+  }
+}
+
+function toggleFullscreen() {
+  if (!document.fullscreenElement) {
+    requestFullScreenSafe();
+  } else {
+    if (document.exitFullscreen) document.exitFullscreen();
+  }
+}
+
+function changeFontSize(delta) {
+  fontSize = Math.min(28, Math.max(14, fontSize + delta));
+  document.getElementById("question-container").style.fontSize = fontSize + "px";
+}
+
+function toggleNavSidebar() {
+  document.getElementById("nav-sidebar").classList.toggle("collapsed");
+}
+
+function buildNavGrid() {
+  const grid = document.getElementById("nav-grid");
+  grid.innerHTML = "";
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "nav-btn";
+    btn.id = `nav-btn-${idx}`;
+    btn.innerText = q.no;
+    btn.onclick = () => {
+      playClickSound();
+      renderQuestion(idx);
+    };
+    grid.appendChild(btn);
+  });
+  updateNavStatus();
+}
+
+function isQuestionAnswered(q) {
+  const ans = userAnswers[q.no];
+  if (!ans) return false;
+  if (q.type === "pg" || q.type === "order") return ans !== "";
+  if (q.type === "mcma" || q.type === "bs") return ans.length === 3 && ans.every(v => v === "B" || v === "S");
+  if (q.type === "match") return ans.length === 3 && ans.every(v => v !== "");
+  if (q.type.startsWith("essay")) return ans.trim().length >= 5;
+  return false;
+}
+
+function updateNavStatus() {
+  let answeredCount = 0;
+  QUESTIONS.forEach((q, idx) => {
+    const btn = document.getElementById(`nav-btn-${idx}`);
+    if (!btn) return;
+    btn.classList.remove("active", "answered");
+    if (isQuestionAnswered(q)) {
+      btn.classList.add("answered");
+      answeredCount++;
+    }
+    if (idx === currentQIndex) {
+      btn.classList.add("active");
+    }
+  });
+  document.getElementById("progress-text").innerText = `Terjawab: ${answeredCount} / ${QUESTIONS.length}`;
+}
+
+function renderQuestion(idx) {
+  currentQIndex = idx;
+  const q = QUESTIONS[idx];
+  const container = document.getElementById("question-container");
+  container.scrollTop = 0;
+
+  let typeLabel = "Pilihan Ganda";
+  if (q.type === "mcma") typeLabel = "Pilihan Ganda Kompleks (Centang)";
+  if (q.type === "bs") typeLabel = "Benar / Salah";
+  if (q.type === "order") typeLabel = "Mengurutkan Paragraf";
+  if (q.type === "match") typeLabel = "Menjodohkan Nilai Cerita";
+  if (q.type.startsWith("essay")) typeLabel = "Uraian Singkat";
+
+  // Image HTML: Large & clear without displaying filename text
+  let imageHtml = "";
+  if (q.image) {
+    imageHtml = `
+      <div class="stimulus-image-wrapper">
+        <img src="${q.image}" alt="Ilustrasi Soal" onerror="this.parentElement.style.display='none'">
+      </div>
+    `;
+  }
+
+  let inputHtml = "";
+  const letters = ["A", "B", "C", "D"];
+
+  if (q.type === "pg" || q.type === "order") {
+    const opts = shuffledOptionsMap[q.no];
+    inputHtml = `<div class="options-list">`;
+    opts.forEach((opt, i) => {
+      const isSelected = userAnswers[q.no] === opt.id;
+      inputHtml += `
+        <div class="option-item ${isSelected ? 'selected' : ''}" onclick="selectPG(${q.no}, '${opt.id}')">
+          <div class="option-letter">${letters[i]}</div>
+          <div style="flex:1; padding-top:4px;">${opt.text}</div>
+        </div>
+      `;
+    });
+    inputHtml += `</div>`;
+  } else if (q.type === "mcma") {
+    const currentArr = userAnswers[q.no] || ["S", "S", "S"];
+    if (!userAnswers[q.no]) userAnswers[q.no] = currentArr;
+    inputHtml = `<div class="options-list">`;
+    q.items.forEach((itemText, i) => {
+      const checked = currentArr[i] === "B";
+      inputHtml += `
+        <label class="option-item ${checked ? 'selected' : ''}" style="align-items:center;">
+          <input type="checkbox" style="width:24px;height:24px;accent-color:var(--purple);" ${checked ? 'checked' : ''} onchange="toggleMCMA(${q.no}, ${i}, this.checked)">
+          <span style="flex:1;">${itemText}</span>
+        </label>
+      `;
+    });
+    inputHtml += `</div>`;
+  } else if (q.type === "bs") {
+    const currentArr = userAnswers[q.no] || ["", "", ""];
+    inputHtml = `
+      <table class="pgk-table">
+        <thead>
+          <tr>
+            <th style="text-align:left;">Pernyataan</th>
+            <th style="width:90px;">Benar</th>
+            <th style="width:90px;">Salah</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${q.rows.map((rowText, i) => `
+            <tr>
+              <td>${rowText}</td>
+              <td style="text-align:center;">
+                <input type="radio" class="pgk-radio" name="bs_${q.no}_${i}" ${currentArr[i]==='B'?'checked':''} onchange="selectBS(${q.no}, ${i}, 'B')">
+              </td>
+              <td style="text-align:center;">
+                <input type="radio" class="pgk-radio" name="bs_${q.no}_${i}" ${currentArr[i]==='S'?'checked':''} onchange="selectBS(${q.no}, ${i}, 'S')">
+              </td>
+            </tr>
+          `).join("")}
+        </tbody>
+      </table>
+    `;
+  } else if (q.type === "match") {
+    const currentArr = userAnswers[q.no] || ["", "", ""];
+    inputHtml = q.pairs.map((p, i) => `
+      <div class="match-row">
+        <div style="flex:1; min-width:240px;">${p.label}</div>
+        <select class="match-select" onchange="selectMatch(${q.no}, ${i}, this.value)">
+          <option value="">-- Pilih Nilai --</option>
+          ${p.options.map(o => `<option value="${o}" ${currentArr[i]===o?'selected':''}>${o}</option>`).join("")}
+        </select>
+      </div>
+    `).join("");
+  } else if (q.type.startsWith("essay")) {
+    const val = userAnswers[q.no] || "";
+    inputHtml = `
+      <textarea class="essay-textarea" placeholder="Ketik jawabanmu dengan jelas di sini..." oninput="inputEssay(${q.no}, this.value)">${val}</textarea>
+    `;
+  }
+
+  container.innerHTML = `
+    <div class="q-meta-bar">
+      <span class="q-number-badge">Soal Nomor ${q.no}</span>
+      <span class="q-type-tag">${typeLabel}</span>
+    </div>
+    ${q.stimulus || ""}
+    ${imageHtml}
+    <div class="question-text">${q.q}</div>
+    ${inputHtml}
+  `;
+
+  document.getElementById("btn-prev").disabled = idx === 0;
+  document.getElementById("btn-next").innerText = idx === QUESTIONS.length - 1 ? "✅ Selesai" : "Selanjutnya ➡️";
+  updateNavStatus();
+}
+
+function selectPG(qNo, optId) {
+  playClickSound();
+  userAnswers[qNo] = optId;
+  renderQuestion(currentQIndex);
+}
+
+function toggleMCMA(qNo, rowIdx, isChecked) {
+  playClickSound();
+  if (!userAnswers[qNo]) userAnswers[qNo] = ["S", "S", "S"];
+  userAnswers[qNo][rowIdx] = isChecked ? "B" : "S";
+  renderQuestion(currentQIndex);
+}
+
+function selectBS(qNo, rowIdx, val) {
+  playClickSound();
+  if (!userAnswers[qNo]) userAnswers[qNo] = ["", "", ""];
+  userAnswers[qNo][rowIdx] = val;
+  updateNavStatus();
+}
+
+function selectMatch(qNo, rowIdx, val) {
+  playClickSound();
+  if (!userAnswers[qNo]) userAnswers[qNo] = ["", "", ""];
+  userAnswers[qNo][rowIdx] = val;
+  updateNavStatus();
+}
+
+function inputEssay(qNo, val) {
+  userAnswers[qNo] = val;
+  updateNavStatus();
+}
+
+function prevQuestion() {
+  playClickSound();
+  if (currentQIndex > 0) renderQuestion(currentQIndex - 1);
+}
+
+function nextQuestion() {
+  playClickSound();
+  if (currentQIndex < QUESTIONS.length - 1) {
+    renderQuestion(currentQIndex + 1);
+  } else {
+    confirmFinishExam();
+  }
+}
+
+function confirmFinishExam() {
+  const unanswered = QUESTIONS.filter(q => !isQuestionAnswered(q)).map(q => q.no);
+  if (unanswered.length > 0) {
+    const ok = confirm(`Masih ada ${unanswered.length} soal yang belum dijawab (Nomor: ${unanswered.join(", ")}).\nApakah kamu yakin ingin mengumpulkan sekarang?`);
+    if (!ok) return;
+  } else {
+    if (!confirm("Apakah kamu sudah yakin dengan semua jawabanmu dan ingin mengumpulkan?")) return;
+  }
+  gradeExam();
+}
+
+// ================= 9. GRADING & FEEDBACK ENGINE =================
+function gradeEssay(qNo, text) {
+  const t = (text || "").toLowerCase().trim();
+  if (t.length < 8) return false;
+  if (qNo === 37) {
+    const conj = ["karena", "sebab", "akibatnya", "sehingga", "oleh karena itu", "maka"];
+    const matches = conj.filter(c => t.includes(c));
+    return matches.length >= 1 && t.length >= 20;
+  }
+  if (qNo === 39) {
+    const kw = ["pantang menyerah", "putus asa", "berusaha", "hemat", "kreatif", "solusi", "perbaiki", "memperbaiki", "rajin"];
+    return kw.some(k => t.includes(k));
+  }
+  if (qNo === 40) {
+    const kw = ["tekun", "ketekunan", "pendidikan", "kreatif", "hemat", "menabung", "perbaiki", "memperbaiki", "menghitung", "jasa", "berusaha"];
+    return kw.some(k => t.includes(k));
+  }
+  return false;
+}
+
+function gradeExam() {
+  let correctList = [];
+  let wrongList = [];
+
+  QUESTIONS.forEach(q => {
+    let isCorrect = false;
+    const ans = userAnswers[q.no];
+
+    if (q.type === "pg" || q.type === "order") {
+      isCorrect = (ans === q.answer);
+    } else if (q.type === "mcma" || q.type === "bs" || q.type === "match") {
+      isCorrect = Array.isArray(ans) && ans.length === 3 && ans.every((v, i) => v === q.answer[i]);
+    } else if (q.type.startsWith("essay")) {
+      isCorrect = gradeEssay(q.no, ans);
+    }
+
+    if (isCorrect) {
+      correctList.push(q);
+    } else {
+      wrongList.push(q);
+    }
+  });
+
+  // 40 soal -> skala 100 (masing-masing bobot 2.5 poin)
+  const score = Math.round((correctList.length / QUESTIONS.length) * 100);
+  const passed = score > 79; // Target siswa diatas 79 (minimal 80)
+
+  if (document.fullscreenElement) {
+    document.exitFullscreen().catch(() => {});
+  }
+
+  document.getElementById("exam-screen").classList.add("hidden");
+  document.getElementById("home-top-bar").classList.remove("hidden");
+  document.getElementById("result-screen").classList.remove("hidden");
+
+  const detailSummary = `Benar: [${correctList.map(x=>x.no).join(",")}] | Salah: [${wrongList.map(x=>x.no).join(",")}]`;
+  logActivity(
+    `Selesai Mengerjakan Remedial (Percobaan ke-${currentAttempt})`,
+    score,
+    correctList.length,
+    wrongList.length,
+    passed ? "LULUS REMIDIAL" : "WAJIB MENGULANG",
+    detailSummary
+  );
+
+  const resultCard = document.getElementById("result-card");
+
+  if (passed) {
+    playSuccessSound();
+    speakText(`Selamat ${currentStudent.name}! Anda Lulus Remidial dengan nilai ${score}.`);
+    const todayStr = new Date().toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
+
+    resultCard.innerHTML = `
+      <div style="text-align:center;">
+        <div class="badge-header" style="background:var(--green);">🎉 SELAMAT ANDA LULUS REMIDIAL! 🎉</div>
+        <h2 style="font-size:28px; color:var(--purple); margin-bottom:6px;">Nilai Akhir Perbaikan: ${score}</h2>
+        <p style="font-weight:700; color:#4A5568;">Benar: ${correctList.length} soal • Salah: ${wrongList.length} soal • Percobaan ke-${currentAttempt}</p>
+      </div>
+
+      <div id="certificate-area" class="cert-container">
+        <div class="cert-ribbon">🏅</div>
+        <div style="font-size:13px; font-weight:800; letter-spacing:2px; color:#744210;">KORWIL KAPANEWON NGAGLIK • KABUPATEN SLEMAN</div>
+        <h1 class="cert-title">SERTIFIKAT KELULUSAN REMIDIAL</h1>
+        <p style="font-size:15px; font-weight:700; color:#4A5568; margin-top:10px;">Diberikan dengan bangga kepada:</p>
+        <div class="cert-name">${currentStudent.name}</div>
+        <p style="font-size:15px; font-weight:700; color:#2D3748;">Nomor Absen: ${currentAbsen} • Kelas VI (Enam)</p>
+        <p style="font-size:16px; line-height:1.6; max-width:620px; margin:16px auto; color:#2D3748;">
+          Telah melaksanakan program <strong>Remidial / Perbaikan Penilaian Sumatif Akhir Semester (PSAS) Bahasa Indonesia</strong> dengan penuh semangat dan kejujuran, serta dinyatakan <strong>LULUS</strong> melampaui target KKM dengan perolehan nilai akhir <strong>${score}</strong>.
+        </p>
+        <div style="display:flex; justify-content:space-around; margin-top:28px; font-size:14px; font-weight:700;">
+          <div>
+            <div>ID Perangkat Siswa</div>
+            <div style="color:#718096; font-family:monospace;">${deviceId}</div>
+          </div>
+          <div>
+            <div>Sleman, ${todayStr}</div>
+            <div style="margin-top:32px; border-top:2px solid #2D3748; padding-top:4px;">Guru Kelas VI</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <button class="btn-primary btn-success" style="flex:1;" onclick="window.print()">🖨️ CETAK / SIMPAN SERTIFIKAT</button>
+        <button class="btn-primary btn-purple" style="flex:1;" onclick="backToHome()">🏠 SELESAI & KEMBALI KE HOME</button>
+      </div>
+    `;
+  } else {
+    playAlertSound();
+    speakText(`Nilai kamu ${score}, belum mencapai target minimal 80. Silakan pelajari petunjuk soal yang salah dan ulangi kembali.`);
+
+    resultCard.innerHTML = `
+      <div style="text-align:center;">
+        <div class="badge-header" style="background:#FEB2B2;">⚠️ BELUM MENCAPAI TARGET KKM (> 79)</div>
+        <h2 style="font-size:28px; color:#C53030; margin-bottom:4px;">Nilai Kamu: ${score} (Percobaan ke-${currentAttempt})</h2>
+        <p style="font-weight:700; color:#4A5568; margin-bottom:14px;">
+          Kamu wajib mengulang hingga nilai mencapai minimal <strong>80</strong>.<br>
+          ✅ <strong>Nomor Benar (${correctList.length}):</strong> ${correctList.map(q => q.no).join(", ") || "-"}<br>
+          ❌ <strong>Nomor Salah (${wrongList.length}):</strong> ${wrongList.map(q => q.no).join(", ") || "-"}
+        </p>
+      </div>
+
+      <div style="background:#FFFBEB; border:2px solid #F59E0B; border-radius:14px; padding:12px; font-size:14px; font-weight:700; color:#92400E;">
+        💡 <strong>Petunjuk Perbaikan:</strong> Pelajari penjelasan kesalahan di bawah ini untuk menemukan jawaban yang tepat pada percobaan berikutnya!
+      </div>
+
+      <div class="feedback-list">
+        ${wrongList.map(q => `
+          <div class="fb-item fb-wrong">
+            <div style="font-weight:800; color:#C53030; margin-bottom:4px;">❌ Soal Nomor ${q.no}</div>
+            <div style="font-size:14px; color:#2D3748; margin-bottom:6px;"><em>"${q.q.replace(/<[^>]*>?/gm, '')}"</em></div>
+            <div style="font-size:14px; background:#FFF; padding:8px 12px; border-radius:10px; border:1px dashed #FC8181;">
+              <strong>Petunjuk:</strong> ${q.hint}
+            </div>
+          </div>
+        `).join("")}
+      </div>
+
+      <div style="margin-top:20px;">
+        <button class="btn-primary" onclick="startRemedialExam()">🔄 ULANGI PERBAIKAN SEKARANG (PERCOBAAN KE-${currentAttempt + 1})</button>
+      </div>
+    `;
+  }
+}
+
+function backToHome() {
+  playClickSound();
+  window.speechSynthesis.cancel();
+  document.getElementById("result-screen").classList.add("hidden");
+  document.getElementById("login-screen").classList.remove("hidden");
+  document.getElementById("absen-input").value = "";
+  checkDeviceLock();
+}
+
+// ================= 10. SECRET TEACHER / ADMIN PANEL =================
+function setupSecretAdmin() {
+  const trigger = document.getElementById("secret-admin-trigger");
+  let clicks = 0;
+  trigger.addEventListener("click", () => {
+    clicks++;
+    if (clicks >= 3) {
+      clicks = 0;
+      openAdminModal();
+    }
+    setTimeout(() => { clicks = 0; }, 1500);
+  });
+
+  // Also shortcut Ctrl + Shift + G
+  document.addEventListener("keydown", (e) => {
+    if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === "g") {
+      openAdminModal();
+    }
+  });
+}
+
+function openAdminModal() {
+  document.getElementById("admin-modal").classList.remove("hidden");
+  document.getElementById("admin-login-box").classList.remove("hidden");
+  document.getElementById("admin-dashboard").classList.add("hidden");
+  document.getElementById("admin-pin-input").value = "";
+}
+
+function closeAdminModal() {
+  document.getElementById("admin-modal").classList.add("hidden");
+}
+
+function verifyAdminPin() {
+  const pin = document.getElementById("admin-pin-input").value;
+  if (pin === "123456") {
+    document.getElementById("admin-login-box").classList.add("hidden");
+    document.getElementById("admin-dashboard").classList.remove("hidden");
+    document.getElementById("sheets-url-input").value = DEFAULT_SHEETS_URL;
+    renderAdminLogs();
+  } else {
+    alert("PIN Guru salah!");
+  }
+}
+
+function saveSheetsUrl() {
+  const url = document.getElementById("sheets-url-input").value.trim();
+  localStorage.setItem(STORAGE_KEYS.SHEETS_URL, url);
+  alert("URL Google Spreadsheet berhasil disimpan!");
+}
+
+function renderAdminLogs() {
+  const logs = JSON.parse(localStorage.getItem(STORAGE_KEYS.LOGS) || "[]");
+  const tbody = document.querySelector("#admin-log-table tbody");
+  tbody.innerHTML = logs.map(l => `
+    <tr>
+      <td>${l.timestamp}</td>
+      <td><code>${l.deviceId}</code></td>
+      <td><strong>${l.studentName}</strong></td>
+      <td>${l.absen}</td>
+      <td>${l.initialScore}</td>
+      <td>Ke-${l.attempt}</td>
+      <td>${l.activity}</td>
+      <td><strong>${l.remedialScore}</strong></td>
+      <td>${l.status}</td>
+    </tr>
+  `).join("");
+}
+
+function exportCSV() {
+  const logs = JSON.parse(localStorage.getItem(STORAGE_KEYS.LOGS) || "[]");
+  let csv = "Waktu,ID Perangkat,Nama Siswa,No Absen,Nilai Awal,Percobaan Ke,Aktivitas,Skor Remedial,Benar,Salah,Status,Detail\n";
+  logs.forEach(l => {
+    csv += `"${l.timestamp}","${l.deviceId}","${l.studentName}","${l.absen}","${l.initialScore}","${l.attempt}","${l.activity}","${l.remedialScore}","${l.correctCount}","${l.wrongCount}","${l.status}","${l.detail}"\n`;
+  });
+  const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob);
+  link.download = `Monitoring_Remedial_BIndo_${new Date().toISOString().slice(0,10)}.csv`;
+  link.click();
+}
+
+function resetDeviceLock() {
+  if (confirm("Reset kunci perangkat ini agar dapat dipakai menguji siswa lain?")) {
+    localStorage.removeItem(STORAGE_KEYS.LOCKED_STUDENT);
+    const select = document.getElementById("student-select");
+    select.disabled = false;
+    select.value = "";
+    document.getElementById("locked-notice").classList.add("hidden");
+    alert("Kunci perangkat berhasil direset!");
+  }
+}
+</script>
+</body>
+</html>
